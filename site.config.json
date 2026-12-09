@@ -17,8 +17,8 @@
   },
   "fontStack": "'Public Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif",
   "ga4": {
-    "enabled": false,
-    "measurementId": "G-XXXXXXXXXX"
+    "enabled": true,
+    "measurementId": "G-7MYSWLJVGJ"
   },
   "recaptcha": {
     "enabled": true
