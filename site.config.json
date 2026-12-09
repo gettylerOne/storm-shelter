@@ -334,5 +334,10 @@
       "I started this because finding a storm shelter installer you can trust shouldn't be a guessing game. I don't build shelters. This is a referral service: you tell us what you need, and we connect you with an independent local installer who does the work.",
       "Ask them the hard questions on this page."
     ]
+  },
+  "indexTaxCredit": false,
+  "callrail": {
+    "enabled": false,
+    "swapScriptUrl": ""
   }
 }

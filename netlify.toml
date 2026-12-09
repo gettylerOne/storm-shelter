@@ -3,6 +3,9 @@
   command = "node build.mjs"
   publish = "public"
 
+[functions]
+  directory = "netlify/functions"
+
 [[headers]]
   for = "/*"
   [headers.values]

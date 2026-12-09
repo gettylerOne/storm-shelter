@@ -190,6 +190,7 @@ button[disabled] { opacity: .7; cursor: wait; }
   padding: 8px 12px; color: var(--muted); font-size: 14px; background: var(--surface);
 }
 .field-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0 16px; }
+.field-full { grid-column: 1 / -1; }
 .field { margin: .85rem 0; }
 .field label { display: block; font-weight: 600; font-size: 15px; margin-bottom: 4px; }
 .field input, .field select {

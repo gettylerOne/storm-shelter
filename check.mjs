@@ -122,7 +122,7 @@ for (const file of htmls) {
  const relative = path.relative(root, file).replaceAll(path.sep, '/');
  const url = base + (relative === 'index.html' ? '/' : relative === '404.html' ? '/404.html' : '/' + relative.replace(/index\.html$/, ''));
  // Preview's global noindex does not change which pages are intended for the sitemap.
- const excluded = ['/404.html', '/thank-you/', '/tax-credit/'].includes(url.slice(base.length));
+ const excluded = ['/404.html', '/thank-you/', ...(config.indexTaxCredit === true ? [] : ['/tax-credit/'])].includes(url.slice(base.length));
  if (!excluded) indexedUrls.push(url);
  const schemas = [...html.matchAll(/<script\s+type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/gi)].flatMap(m => { try { const x=JSON.parse(m[1]); return Array.isArray(x)?x:[x]; } catch { return []; } });
  if (!excluded && !['/','/privacy/','/terms/'].includes(url.slice(base.length)) && !schemas.some(x=>x['@type']==='BreadcrumbList')) fail(file, 'Missing BreadcrumbList');
@@ -171,7 +171,7 @@ if(failures) process.exitCode=1;
 const areaHub=await readFile(path.join(root,'areas/index.html'),'utf8');
 for(const city of config.cities){const url=`/areas/${city.toLowerCase().replaceAll(' ','-')}-al/`;if(!areaHub.includes(`href="${url}"`))fail(path.join(root,'areas/index.html'),`Missing city link: ${city}`)}
 for(const url of ['/areas/','/guides/','/cost-guide/','/faq/',...config.cities.map(c=>`/areas/${c.toLowerCase().replaceAll(' ','-')}-al/`),...JSON.parse(await readFile('content/guides.json','utf8')).map(g=>`/guides/${g.slug}/`)]) if(!sitemapUrls.includes(base+url)) fail(path.join(root,'sitemap.xml'),`Required URL missing: ${url}`);
-if(sitemapUrls.includes(base+'/tax-credit/')) fail(path.join(root,'sitemap.xml'),'Noindex tax credit included');
+if(config.indexTaxCredit !== true && sitemapUrls.includes(base+'/tax-credit/')) fail(path.join(root,'sitemap.xml'),'Noindex tax credit included');
 if(failures) process.exitCode=1;
 
 for (const file of htmls) {
