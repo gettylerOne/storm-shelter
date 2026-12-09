@@ -1,0 +1,817 @@
+{
+  "services": {
+    "underground": {
+      "intro": "Explore below-ground shelter options for your property and household.",
+      "sections": [
+        [
+          "Plan around your property",
+          "An installer can assess soil, drainage, utilities, access for equipment, and the best route from your home. Ask how the entrance will remain accessible during severe weather and after debris falls."
+        ],
+        [
+          "Questions to ask",
+          "Discuss capacity, ventilation, anchoring, drainage, maintenance, and whether permits or inspections apply. Ask the installer which standards, such as FEMA P-361 or ICC 500, are relevant to the proposed design."
+        ],
+        [
+          "Who may prefer below ground",
+          "A household with suitable outdoor space may want to compare a below-ground entrance with a room inside the home. The distance from occupied rooms, steps and accessibility can determine whether the location is practical."
+        ],
+        [
+          "Care and comparison",
+          "Ask how to inspect the door, manage drainage and keep the entrance clear. Compare written scopes for excavation, backfill, restoration and any work that might be excluded."
+        ]
+      ],
+      "faq": [
+        [
+          "Can an underground shelter go anywhere in a yard?",
+          "No location should be assumed suitable. Ask for an assessment of soil, drainage, utilities and equipment access."
+        ],
+        [
+          "How will I enter after installation?",
+          "Ask the installer to demonstrate the entrance and discuss steps, door operation and accessibility for everyone who may use it."
+        ],
+        [
+          "What work should an underground estimate describe?",
+          "Request details for excavation, installation, backfill, cleanup and restoration, including exclusions."
+        ]
+      ]
+    },
+    "garage": {
+      "intro": "Consider a shelter set into a garage floor, with access close to home.",
+      "sections": [
+        [
+          "Make the garage work",
+          "A garage-floor installation needs a site assessment. Ask about the existing slab, buried utilities, drainage, vehicle clearance, and the equipment needed to excavate and install the unit."
+        ],
+        [
+          "Think through access",
+          "Discuss door operation, ventilation, capacity, and how everyone in the household will reach and enter the shelter. Check local permit and inspection requirements with the appropriate city office."
+        ],
+        [
+          "Who might choose a garage location",
+          "A garage can put an entrance close to the house, but parking, storage and the household’s mobility needs should be considered. Ask how the door operates and what clearance it requires."
+        ],
+        [
+          "Maintenance and estimates",
+          "Discuss cleaning, ventilation and keeping the opening accessible. Compare proposals for cutting and repairing concrete, handling soil, cleanup and the treatment of unexpected site conditions."
+        ]
+      ],
+      "faq": [
+        [
+          "Can a car park over the shelter?",
+          "Ask the installer about the specific door design, clearance and operating instructions before planning vehicle placement."
+        ],
+        [
+          "Does every garage floor work?",
+          "No. The slab, utilities, drainage and access need a property-specific assessment."
+        ],
+        [
+          "What should a garage-floor quote include?",
+          "Ask for a written scope covering slab work, excavation, installation, repair and cleanup."
+        ]
+      ]
+    },
+    "above-ground": {
+      "intro": "Compare above-ground safe room options for convenient access when storms approach.",
+      "sections": [
+        [
+          "Find a practical location",
+          "An installer can assess whether a garage, interior space, or another location is suitable. Door clearance, foundation conditions, available space, and accessibility all matter."
+        ],
+        [
+          "Evaluate the details",
+          "Ask about anchoring, ventilation, capacity, and the standards relevant to the design, such as FEMA P-361 or ICC 500. Verify the installer's license and insurance and check local requirements before work begins."
+        ],
+        [
+          "Who may benefit from an accessible location",
+          "An above-ground room can be considered where stairs or an outdoor route are difficult. Compare actual entry clearance, proximity to occupied rooms and the foundation needed for the proposed unit."
+        ],
+        [
+          "Care and installer comparisons",
+          "Ask for instructions for the door, ventilation and routine inspection. Compare how proposals address foundation preparation, anchoring, installation, permits and restoration of affected finishes."
+        ]
+      ],
+      "faq": [
+        [
+          "Can a safe room be placed inside an existing home?",
+          "It may be possible depending on available space, access and the structure. Ask an installer to assess the proposed location."
+        ],
+        [
+          "What supports an above-ground room?",
+          "The foundation and anchoring depend on the proposed design and site. Request an explanation and documentation from the installer."
+        ],
+        [
+          "How should the door be maintained?",
+          "Ask for the manufacturer’s instructions and a practical inspection and maintenance routine."
+        ]
+      ]
+    },
+    "community": {
+      "intro": "Start a conversation about shelter planning for a workplace, organization, or shared property.",
+      "sections": [
+        [
+          "Start with the people",
+          "Consider the number of occupants, accessibility, operating hours, and how people will be alerted and reach the shelter. A qualified installer can help evaluate the site and intended use."
+        ],
+        [
+          "Coordinate the project",
+          "Ask about design standards, including whether FEMA P-361 or ICC 500 applies, along with engineering, permits, inspections, and ongoing maintenance. Confirm requirements with local officials and your insurer."
+        ],
+        [
+          "Plan for different users",
+          "Consider employees, visitors, students or other intended occupants and how each group receives instructions. Discuss accessibility and management responsibilities with the property owner and qualified professionals."
+        ],
+        [
+          "Operations and comparing proposals",
+          "Ask for a written scope covering site preparation, installation, reviews, maintenance and training. Compare assumptions about occupancy and access, and clarify who will maintain the space and keep routes open."
+        ]
+      ],
+      "faq": [
+        [
+          "Who should be involved in a shared shelter plan?",
+          "Include the property owner, facility manager, intended users and qualified design and installation professionals as appropriate."
+        ],
+        [
+          "How should an organization plan access?",
+          "Discuss alerts, accessible routes, operating hours and who opens and maintains the space."
+        ],
+        [
+          "What belongs in a community shelter proposal?",
+          "Ask for design assumptions, site work, installation, review responsibilities, maintenance instructions and exclusions in writing."
+        ]
+      ]
+    }
+  },
+  "areas": {
+    "Hoover": {
+      "intro": "Hoover crosses the Jefferson and Shelby County line, making your address the starting point for shelter planning. The county determines which warning system and emergency management office to use.",
+      "sections": [
+        [
+          "Start with the county line",
+          "Look up the county for your address before registering for alerts or calling an emergency management office. Save the correct signup link with your household emergency contacts. If a homeowners association reviews exterior changes, ask it about its process as well. Association review and a building permit are separate questions; contact the city office about the proposed shelter before committing to a design."
+        ],
+        [
+          "A basement and a safe room",
+          "If your house has a basement, ask an installer whether a purpose-built safe room could fit there. FEMA describes an in-ground safe room as surrounded by soil on all sides; a basement alone does not necessarily meet that description. Request documentation for the proposed design and its anchoring, then check that everyone can reach the entrance and operate the door."
+        ],
+        [
+          "Evaluate an attached garage slab",
+          "An attached garage may put a shelter near the house, but its existing slab needs evaluation. FEMA guidance calls for checking whether the foundation can resist the loads from the safe room walls and anchors. Ask what information the installer needs to make that assessment and how the work would affect parking, door clearance and access. Include the slab assessment and any proposed foundation changes in the written scope you review."
+        ]
+      ],
+      "faq": [
+        [
+          "Which alerts should I choose in Hoover?",
+          "First establish whether your address is in Jefferson or Shelby County. Use the matching signup in the local resources box and check the contact methods you want to receive."
+        ],
+        [
+          "Does a basement count as an in-ground shelter?",
+          "Not automatically. Ask how the proposed room is designed and anchored, and whether it meets the applicable criteria."
+        ],
+        [
+          "Should I ask my HOA before ordering?",
+          "If an association reviews changes to your property, ask it about the proposed location and any documents it needs. Also check permit and inspection questions with the city."
+        ]
+      ],
+      "nearby": [
+        "Vestavia Hills",
+        "Helena",
+        "Pelham"
+      ],
+      "service": "garage-floor-shelters"
+    },
+    "Vestavia Hills": {
+      "intro": "Vestavia Hills addresses can fall in Jefferson or Shelby County, so verify your county before using local emergency resources. A home shelter plan should also account for the route to its door.",
+      "sections": [
+        [
+          "Check the shelter you might use",
+          "The Liberty Park Shelter is in service only while the sports fields are in use. If you expect to rely on it, confirm its availability and make a separate plan for times when it is closed. Your household should know where to go when a warning arrives, including how to receive that warning at home. Ask the local operator how opening information is shared, and make sure everyone knows the alternative destination."
+        ],
+        [
+          "Read the city code listing",
+          "Vestavia Hills lists the 2021 International Building Code on its building safety page. Ask the building official which edition applies to your project and which ICC 500 edition the local code references. Bring the proposed location and the shelter documentation to that conversation so the office can explain what it needs. Keep the office’s answer with the design paperwork, especially if the proposed location changes later."
+        ],
+        [
+          "Consider an entrance on a slope",
+          "If your lot slopes and you are considering an in-ground shelter, ask how water will be directed away from its entrance. FEMA recommends grading the ground away from an in-ground entrance. Discuss the door, drainage and route from the house with the installer, and consider whether each person can use that route quickly. Include any steps and the door swing in your discussion, along with how the opening will be kept clear."
+        ]
+      ],
+      "faq": [
+        [
+          "Which county should I select for alerts in Vestavia Hills?",
+          "Use the county associated with your specific address, then choose its alert signup from the box. The city spans both Jefferson and Shelby."
+        ],
+        [
+          "Is Liberty Park Shelter always open?",
+          "The listed shelter is in service only when the sports fields are in use. Confirm current access and have another plan for other times."
+        ],
+        [
+          "What should I ask about a sloping site?",
+          "Ask how the entrance will shed surface water and how the door will stay accessible. FEMA recommends grading ground away from an in-ground entrance."
+        ]
+      ],
+      "nearby": [
+        "Hoover",
+        "Homewood",
+        "Mountain Brook"
+      ],
+      "service": "underground-storm-shelters"
+    },
+    "Mountain Brook": {
+      "intro": "Mountain Brook homeowners can start with Jefferson County alerts and the city building inspections office. A basement location deserves the same careful design questions as any other proposed safe room.",
+      "sections": [
+        [
+          "Look beyond the basement label",
+          "A basement can provide a possible location, but the space itself is not necessarily a purpose-built safe room. Ask an installer for the design documentation, including how the room and door are anchored. Consider the route from occupied rooms and whether every household member can enter and close the door without assistance. Ask whether the proposed door can open if debris collects outside, and keep the manufacturer’s operating instructions where your household can find them."
+        ],
+        [
+          "Call inspections before signing",
+          "Before signing a Mountain Brook shelter contract, describe the proposed work to Building Inspections. Ask what plans, permits and inspections the office expects and which code editions apply. Compare its answers with the installer’s written scope so you know who will submit documents and arrange inspections. Write down the office’s answers and ask whether a change to the location would require another review."
+        ],
+        [
+          "Ask about flood siting",
+          "For a proposed location, ask floodplain management or the building official whether flood hazards affect the site. FEMA’s residential safe room guidance addresses flood siting, including circumstances in which a location is unsuitable. Discuss the answer before choosing an in-ground entrance or relying on a basement location. Bring the proposed location to that conversation and ask whether additional site information is needed before the design proceeds."
+        ]
+      ],
+      "faq": [
+        [
+          "Can I use my basement as a safe room?",
+          "A basement is not automatically a designed safe room. Ask for the proposed room’s design and anchoring documentation before treating it as one."
+        ],
+        [
+          "Who answers permit questions in Mountain Brook?",
+          "Start with Building Inspections using the office link in the resource box. Describe the intended location and ask which documents the office needs."
+        ],
+        [
+          "Who can help with a flood question?",
+          "Ask the building official or floodplain management about the proposed site. Use that information when discussing shelter siting with an installer."
+        ]
+      ],
+      "nearby": [
+        "Homewood",
+        "Vestavia Hills",
+        "Irondale"
+      ],
+      "service": "above-ground-safe-rooms"
+    },
+    "Homewood": {
+      "intro": "A Homewood shelter plan begins with the space available at your own property and a way to receive warnings. The city’s Inspections & Permits office can help identify questions for the proposed location.",
+      "sections": [
+        [
+          "Map the route to the door",
+          "If your lot is small, sketch the house, property lines and possible shelter entrance before calling the city. Ask Inspections & Permits where a shelter or exterior door could sit and which documents it needs. Include obstructions and door swing in the sketch, then check the route with everyone who would use the room. Show the sketch to the installer too, and ask how the door will open without blocking the path from the house."
+        ],
+        [
+          "Keep exterior access practical",
+          "FEMA guidance for a residential exterior safe room places the entrance within 150 feet of a building entrance. Measure the proposed walking route and ask the designer how the requirement applies. Distance is only one part of access: consider steps, mobility needs, door operation and the time needed to reach it. Practice the route in ordinary conditions with anyone who may need help, and keep shoes and essentials accessible."
+        ],
+        [
+          "Set up Jefferson alerts",
+          "Use the Jefferson County signup in the box to choose warning contacts for your household. Check that the devices and contact methods you rely on can receive the messages. Talk through where each person should go after an alert, including an alternative if someone cannot reach the intended shelter. Share the warning plan with visitors or relatives who may be present, and decide who will help anyone needing assistance."
+        ]
+      ],
+      "faq": [
+        [
+          "Can a shelter fit on a small Homewood lot?",
+          "That depends on the actual site and proposed design. Ask the city about property lines and entrance placement before selecting a location."
+        ],
+        [
+          "How far away can an exterior room be?",
+          "FEMA guidance places its entrance within 150 feet of a building entrance. Ask the designer to apply the guidance to the proposed route."
+        ],
+        [
+          "Where do I sign up for warnings?",
+          "The Jefferson County alert link appears in the resource box. Review the contact information and methods you provide during signup."
+        ]
+      ],
+      "nearby": [
+        "Mountain Brook",
+        "Vestavia Hills",
+        "Irondale"
+      ],
+      "service": "above-ground-safe-rooms"
+    },
+    "Trussville": {
+      "intro": "Trussville spans Jefferson and St. Clair counties, so confirm your address’s county before choosing alerts or a registration route. The city also lists an inspections office for project questions.",
+      "sections": [
+        [
+          "Compare the registration paths",
+          "St. Clair announced a private shelter registry in September 2025; call its emergency management office to confirm how to register. No comparable Jefferson private registry was found in the research. If your address is in Jefferson, ask JCEMA about current options rather than assuming the St. Clair process applies. Keep a record of the answer and update your household plan if the county changes its registration arrangements."
+        ],
+        [
+          "Know the school shelter plan",
+          "The listed community shelters include four Trussville school sites shown in the resource box. Check current availability and opening arrangements before relying on one. Decide how your household will receive a warning, travel there and respond if the site is unavailable or the route cannot be used. Ask the local operator how opening information is communicated, and share the answer with everyone in your household."
+        ],
+        [
+          "Arrange an inspections conversation",
+          "The city lists its Inspections Office on Trussville Clay Road and asks people to call for an appointment for an inspector to come to a site. Describe the proposed shelter and ask what plans the office needs. Confirm applicable codes, permit steps and inspection arrangements before signing a contract. Bring the installer’s available design information and a sketch so the office can identify the relevant review questions."
+        ]
+      ],
+      "faq": [
+        [
+          "Which registry applies to my Trussville address?",
+          "First check whether the address is in Jefferson or St. Clair County. Call the matching emergency management office to ask about its current registration process."
+        ],
+        [
+          "Can I count on a school shelter being open?",
+          "Confirm opening arrangements with the responsible local officials. Keep a backup plan for a warning that arrives when you cannot use the site."
+        ],
+        [
+          "How do I arrange a site visit?",
+          "The city says to call the Inspections Office for an appointment. Its contact details are in the resource box."
+        ]
+      ],
+      "nearby": [
+        "Pinson",
+        "Leeds",
+        "Gardendale"
+      ],
+      "service": "above-ground-safe-rooms"
+    },
+    "Pelham": {
+      "intro": "Pelham homeowners can use Shelby County resources to plan warnings and ask about a personal shelter. Start with the city’s permit procedures before choosing a design.",
+      "sections": [
+        [
+          "Set up ShelbyALerts carefully",
+          "The ShelbyALerts signup asks whether you have a personal storm shelter at home. Review the question when you enroll and keep your contact information current. Phone Do Not Disturb settings can block warnings, so check how your device handles the alert methods you select and make a household backup plan. Ask the office whether the proposed foundation and door details should be included with the application. Keep the answers with your project notes."
+        ],
+        [
+          "Read the permit procedures",
+          "Pelham publishes permit procedures and applications through its city site. Describe the shelter and its proposed location to the office, then ask what plans and inspections are required. The city’s adopted codes page lists the 2021 International Building Code and International Residential Code; confirm which provisions and ICC 500 edition apply. Consider who can assist children or others who may need help, and decide on a meeting place if family members are in different rooms."
+        ],
+        [
+          "Plan a usable entrance",
+          "Whether you are considering a room inside the house or an exterior shelter, trace the route from the places your household spends time. Ask the installer to explain door clearance, anchoring and access for anyone with mobility needs. Put the agreed location and scope in writing before comparing proposals. Check where the door opens and whether daily storage or parked vehicles could obstruct the approach during a warning."
+        ]
+      ],
+      "faq": [
+        [
+          "Does ShelbyALerts ask about a Pelham home shelter?",
+          "Yes, the signup asks whether you have a personal storm shelter at home. Review and update the information through the county’s system."
+        ],
+        [
+          "Can Do Not Disturb affect warnings?",
+          "It can block warnings depending on device settings and delivery method. Check those settings and make sure your household has another way to learn about severe weather."
+        ],
+        [
+          "Which codes does the city list?",
+          "Pelham lists the 2021 IBC and IRC. Ask the building official which editions and shelter provisions apply to your project."
+        ]
+      ],
+      "nearby": [
+        "Alabaster",
+        "Helena",
+        "Hoover"
+      ],
+      "service": "garage-floor-shelters"
+    },
+    "Alabaster": {
+      "intro": "Alabaster directs permit applicants to its online permitting software. For a new home or foundation, shelter planning can begin before concrete is poured.",
+      "sections": [
+        [
+          "Put the shelter into the slab plan",
+          "If you are building or buying new, raise the shelter location before the slab is poured. FEMA says the slab foundation must be capable of resisting loads from the safe room walls and anchors. Ask the designer and builder how that foundation will be evaluated and include the shelter details in the plans submitted for review. Ask the builder to coordinate the shelter design with the foundation plans rather than treating the anchor loads as an afterthought."
+        ],
+        [
+          "Use the city permit account",
+          "Alabaster’s Building and Engineering Services directs permit applications through its online permitting software account. Ask the office which application and supporting plans fit the proposed shelter. Establish who will submit the materials and arrange inspections, and keep copies with the written scope from the installer. Save the submitted plans and any office correspondence so the property owner can find them when an inspection is due."
+        ],
+        [
+          "Choose a warning route",
+          "ShelbyALerts asks about a personal home shelter during signup. Use the county link in the box and consider how each household member will receive a warning. Walk the intended path to the room, including the door swing and any items that could obstruct it during daily use. Share the route and backup plan with family members who may be in different rooms when a warning arrives."
+        ]
+      ],
+      "faq": [
+        [
+          "When should I plan a shelter for a new Alabaster house?",
+          "Raise the question with the builder before the slab is poured. The foundation must be evaluated for the loads from the proposed safe room walls and anchors."
+        ],
+        [
+          "How are city permit applications submitted?",
+          "The city uses an online permitting software account. Ask Building and Engineering Services which application and documents your proposal requires."
+        ],
+        [
+          "Does the county alert signup mention home shelters?",
+          "Yes, ShelbyALerts asks whether you have a personal shelter at home. Check the question and keep your signup information current."
+        ]
+      ],
+      "nearby": [
+        "Pelham",
+        "Helena",
+        "Bessemer"
+      ],
+      "service": "garage-floor-shelters"
+    },
+    "Helena": {
+      "intro": "Helena extends into Jefferson and Shelby counties, so finding the county for your address is the useful first step. It determines which alert and shelter registration information applies.",
+      "sections": [
+        [
+          "Find your county before signing up",
+          "Check the county associated with your Helena address, then use the corresponding alert link in the box. Jefferson and Shelby have separate systems and different private shelter information. Save the relevant emergency management contact with your household plan, and review the signup whenever your contact details change. If you are uncertain which county contains the property, resolve that question before relying on a registration process."
+        ],
+        [
+          "Bring a sketch to the city",
+          "The Building, Planning & Community Development department is at City Hall on Jack Gray Way. Show the office a sketch of the proposed shelter and ask what application, plans and inspections it requires. Ask which building code and ICC 500 editions apply before committing to a design. Bring the installer’s available design details as well, and keep a record of the office’s response with your project notes."
+        ],
+        [
+          "Test the route at home",
+          "Imagine reaching the proposed entrance from bedrooms and the rooms your household uses during the day. Check door clearance, steps and whether someone needs assistance. An installer can explain the proposed anchoring and access, while the city can answer questions about the review process for that location. Consider both day and night access, and include a backup destination in case the planned route cannot be used."
+        ]
+      ],
+      "faq": [
+        [
+          "Which warning system serves my Helena address?",
+          "First verify whether the address is in Jefferson or Shelby County. The resources box links to each county’s signup."
+        ],
+        [
+          "Where can I ask about a building permit?",
+          "Contact Building, Planning & Community Development at City Hall. Bring the proposed location and ask which documents the department needs."
+        ],
+        [
+          "Are both counties using the same shelter registry?",
+          "Their documented approaches differ: ShelbyALerts asks about a home shelter, while no Jefferson private registry was found. Ask the appropriate county office about current options."
+        ]
+      ],
+      "nearby": [
+        "Pelham",
+        "Alabaster",
+        "Hoover"
+      ],
+      "service": "above-ground-safe-rooms"
+    },
+    "Gardendale": {
+      "intro": "Gardendale’s listed community shelter offers one place to investigate while planning for severe weather. A private shelter involves separate decisions about access, design and city review.",
+      "sections": [
+        [
+          "Compare community and home options",
+          "The Gardendale Storm Shelter is listed behind Fire Station #1 at 121 Pinnacle Drive. Confirm when it opens and how you would get there after a warning. Compare that trip with the route to a proposed home shelter, and plan for a time when the community location is closed or unreachable. Ask local officials who operates the shelter and how opening information is communicated when severe weather is expected."
+        ],
+        [
+          "Contact Inspection Services",
+          "Gardendale lists Inspections & Permitting at 925 Main Street. Describe where the shelter would sit and ask which plans, permits and inspections the city requires. Request applicable building code and ICC 500 editions, then share those answers with an installer before accepting a written proposal. Take a sketch and the installer’s available design information to the office so its staff can see what you are proposing."
+        ],
+        [
+          "Make the household route workable",
+          "Consider where each person will be when a warning arrives and who may need help reaching the door. Ask the installer about clearance, operation and anchoring for the selected model. Keep the approach usable in ordinary life, rather than allowing storage to block the intended entrance. Practice the route with the household and consider an alternative if the intended entrance is obstructed during an emergency."
+        ]
+      ],
+      "faq": [
+        [
+          "Where is the Gardendale Storm Shelter?",
+          "The listed location is behind Fire Station #1 at 121 Pinnacle Drive. Verify current opening arrangements before relying on it."
+        ],
+        [
+          "Who handles city permit questions?",
+          "Start with Inspections & Permitting at the address in the resource box. Ask what the office needs for the particular shelter location."
+        ],
+        [
+          "Should I rely only on the community shelter?",
+          "Consider its opening arrangements and your ability to reach it during a warning. Make an alternative plan for a closed site or blocked route."
+        ]
+      ],
+      "nearby": [
+        "Center Point",
+        "Pinson",
+        "Trussville"
+      ],
+      "service": "above-ground-safe-rooms"
+    },
+    "Bessemer": {
+      "intro": "Bessemer residents can use Jefferson County alerts and check the listed community shelter as part of a household plan. Anyone considering a private shelter should also ask the city about its building review.",
+      "sections": [
+        [
+          "Make a community shelter plan",
+          "The listed Bessemer Community Storm Shelter is at 657 9th Avenue SW. Confirm its current opening arrangements before relying on it, and decide how you will get there after a warning. Make an alternate plan for a blocked route or a time when the shelter is unavailable, especially for anyone needing assistance. Include transportation and assistance needs in the plan, and check how the shelter operator communicates an opening to the public."
+        ],
+        [
+          "Clarify codes and plans",
+          "Bessemer’s page says the city enforces the 2015 International Building Code suite and reviews plans before issuing a permit. Ask which building code and ICC 500 editions apply to your shelter. Request the installer’s proposed plans and clarify who will submit them and coordinate the required inspections. Keep copies of the submitted plans and written answers with your project records for the owner and installer to consult."
+        ],
+        [
+          "If you rent your home",
+          "A renter should speak with the owner of record before proposing changes to the property. Ask the city who must submit the application and what permission or documentation is needed. Meanwhile, review the community shelter arrangements and choose a warning method that works for everyone in the household. Discuss where household members will go if they are in different rooms, and consider who can help someone with limited mobility."
+        ]
+      ],
+      "faq": [
+        [
+          "Where is the Bessemer community shelter?",
+          "The existing listing gives 657 9th Avenue SW. Check current opening arrangements with local officials before depending on it."
+        ],
+        [
+          "Does the 2015 code listing settle the shelter standard?",
+          "No. Ask the building official which code and ICC 500 editions apply to the particular proposal."
+        ],
+        [
+          "Can a renter arrange a shelter?",
+          "Discuss the idea with the owner of record first. The city can explain who may apply and what documentation it needs."
+        ]
+      ],
+      "nearby": [
+        "Hoover",
+        "Alabaster",
+        "Vestavia Hills"
+      ],
+      "service": "above-ground-safe-rooms"
+    },
+    "Irondale": {
+      "intro": "Irondale homeowners can prepare for a productive first call to the city by collecting the proposed shelter details. Jefferson County alerts are another part of the household plan.",
+      "sections": [
+        [
+          "Gather documents before calling",
+          "Ask the installer for documentation describing the shelter design, door, anchoring and applicable standards. FEMA P-320 offers consumer guidance on evaluating safe rooms and the information supplied with them. Take those materials and a location sketch to the city conversation, then note any additional plans the office requests. Ask for a written explanation of any foundation work or preparation included in the proposal, as well as work excluded from it."
+        ],
+        [
+          "Reach the inspections office",
+          "Irondale lists Inspections at 1801 Crestwood Boulevard. The city page gives permitting and inspection hours Monday through Thursday, 7 a.m. to 5 p.m. Ask which permit and inspection steps fit your proposal and which building code and ICC 500 editions apply before signing. Keep a record of the office’s answers and share them with the person preparing the application and arranging the work."
+        ],
+        [
+          "Connect warnings to a route",
+          "Enroll through the Jefferson County alert link and review the contact methods offered. Decide where each household member will go when a warning arrives, including a backup if the intended route is blocked. A shelter design also needs a door everyone can reach and operate; raise that question with the installer. Share the plan with other household members and identify who will help anyone who cannot reach the room independently."
+        ]
+      ],
+      "faq": [
+        [
+          "What should I bring to an Irondale permit conversation?",
+          "A site sketch and the installer’s design and anchoring documents give the office a starting point. Ask what additional plans or applications it requires."
+        ],
+        [
+          "When is the inspections office available?",
+          "The city lists permitting and inspection hours Monday through Thursday, 7 a.m. to 5 p.m. Confirm current hours before visiting."
+        ],
+        [
+          "How do I receive Jefferson County alerts?",
+          "Use the signup link in the resource box and select the contact methods that suit your household. Keep those details current."
+        ]
+      ],
+      "nearby": [
+        "Homewood",
+        "Leeds",
+        "Center Point"
+      ],
+      "service": "above-ground-safe-rooms"
+    },
+    "Leeds": {
+      "intro": "Leeds spans Jefferson, St. Clair and Shelby counties, so verify the county for your address before choosing emergency resources. The answer affects both alerts and the private shelter registration question.",
+      "sections": [
+        [
+          "Identify the right county first",
+          "Use your address to establish whether Jefferson, St. Clair or Shelby County is responsible for county emergency information. The box provides a separate alert link and registration note for each. Save the matching contact and ask about community shelter availability before incorporating a public location into your plan. The county office can also explain how residents learn whether a community shelter is open during severe weather."
+        ],
+        [
+          "Ask the fire department division",
+          "The Leeds Fire Department’s Building Safety Division handles permitting and inspection. Describe the proposed shelter location and ask the division which plans and reviews it requires. Confirm the applicable building code and ICC 500 editions, and record who will provide the plans and arrange inspections. Bring a sketch and the installer’s available design documents so the division can identify the questions relevant to your property."
+        ],
+        [
+          "Choose an accessible location",
+          "Compare the path to a proposed shelter from the rooms your household uses. Ask about door swing, anchoring and access for anyone who needs help, then consider how the entrance will remain clear. Request a written scope that explains the work at the site and any exclusions before selecting a proposal. Consider where household members might be during the day and at night, and plan a backup if the route is obstructed."
+        ]
+      ],
+      "faq": [
+        [
+          "Why does the county matter in Leeds?",
+          "The city crosses three counties, each with its own alert and registration information. Check your address first and use the matching row in the box."
+        ],
+        [
+          "Who handles shelter permit questions?",
+          "The Fire Department’s Building Safety Division handles permitting and inspection. Ask the division what it needs for your proposed work."
+        ],
+        [
+          "Does every county offer the same registration?",
+          "No. ShelbyALerts asks about a home shelter, St. Clair announced a registry, and no Jefferson private registry was found; confirm the current process with your county."
+        ]
+      ],
+      "nearby": [
+        "Irondale",
+        "Trussville",
+        "Moody"
+      ],
+      "service": "above-ground-safe-rooms"
+    },
+    "Center Point": {
+      "intro": "Center Point lists Inspection Services as the starting point for building questions. Before requesting a shelter quote, collect the proposed location and ask what the city will need.",
+      "sections": [
+        [
+          "Check the listed codes",
+          "The city’s Inspection Services page lists 2015 ICC codes. Ask which building code and ICC 500 editions apply to the proposed shelter, since the listing alone does not settle every project detail. Give the office a location sketch and ask what plans must accompany the application. Bring the installer’s available design information as well as the sketch, and ask whether the office needs additional foundation or anchoring details."
+        ],
+        [
+          "Coordinate the inspection",
+          "Center Point says inspections are scheduled 24 hours in advance. Ask which stages need inspection and who is responsible for requesting each visit. Compare that answer with the installer’s written scope so that the owner understands how the work and city review fit together. Keep the schedule and the office’s instructions with the project paperwork so the person arranging each visit can find them."
+        ],
+        [
+          "When the household rents",
+          "If you rent, speak with the landlord or owner of record before planning a permanent property change. The city can explain who should submit an application and what supporting documents are needed. While those questions are being settled, sign up for county alerts and agree on a household warning plan. Decide how everyone will receive a warning and where to go if the first planned route is blocked."
+        ]
+      ],
+      "faq": [
+        [
+          "Where is Center Point Inspection Services?",
+          "The office is listed at 2209 Center Point Parkway. Use the city link in the box to confirm current contact details."
+        ],
+        [
+          "How far ahead are inspections scheduled?",
+          "The city page says 24 hours in advance. Ask the office which inspections your proposal requires and who should schedule them."
+        ],
+        [
+          "Can a tenant apply for a shelter?",
+          "Discuss the proposed change with the owner first. Ask Inspection Services who may submit the application and what authorization is needed."
+        ]
+      ],
+      "nearby": [
+        "Pinson",
+        "Gardendale",
+        "Irondale"
+      ],
+      "service": "above-ground-safe-rooms"
+    },
+    "Pinson": {
+      "intro": "Pinson issues its own building permits and inspections, according to a report from April 2021. Confirm the current process with the city before choosing a shelter location.",
+      "sections": [
+        [
+          "Ask the city about the permit",
+          "Contact Pinson using its permit application information and describe the proposed work. Ask which plans and inspections are required and which code editions apply. A sketch showing the house, entrance and proposed shelter gives the office a practical starting point; confirm who will submit the application. Ask the city whether it needs details about the foundation, anchoring or entrance along with the application materials."
+        ],
+        [
+          "Measure a yard shelter route",
+          "If you are considering a detached shelter in the yard, FEMA guidance places the exterior safe room entrance within 150 feet of a building entrance. Measure the route and discuss access with the designer. Plan to move early when severe weather threatens, since reaching an exterior door can take time and conditions can change. Discuss door operation and possible obstructions with the installer, including what household members would do if debris prevents the door from opening."
+        ],
+        [
+          "Check warnings and registration",
+          "Use Jefferson County’s alert signup to establish how your household will receive warnings. No private shelter registry for the county was found in the research, so ask JCEMA whether a current option exists. Keep the shelter entrance clear and tell household members where to go when a warning arrives. Share the warning plan with everyone at home and identify an alternative if the path to the shelter is blocked."
+        ]
+      ],
+      "faq": [
+        [
+          "Does Pinson handle its own permits?",
+          "An April 2021 report says the city took over permits and inspections. Confirm the current procedure directly with the city."
+        ],
+        [
+          "How far can a detached shelter entrance be?",
+          "FEMA guidance specifies an entrance within 150 feet of a building entrance. Ask the designer how to apply that guidance to the route on your property."
+        ],
+        [
+          "Can I register a private shelter with Jefferson County?",
+          "No private registry was found in the research. Ask JCEMA about current options and how responders can locate your shelter."
+        ]
+      ],
+      "nearby": [
+        "Center Point",
+        "Trussville",
+        "Gardendale"
+      ],
+      "service": "underground-storm-shelters"
+    },
+    "Moody": {
+      "intro": "Moody residents can sign up for St. Clair County warnings and ask about the county’s private shelter registry. The city’s Building/Inspections Department is the place to start a permit conversation.",
+      "sections": [
+        [
+          "Ask about the private registry",
+          "St. Clair County announced a private shelter registry in September 2025. Call the county emergency management office to confirm how to register and what information it needs. Registration can help responders know where to look if occupants are trapped after a storm; keep the submitted details current as the county directs. Ask the county how to update a record if the shelter location or contact information changes after registration."
+        ],
+        [
+          "Use Alert St Clair",
+          "The county’s Alert St Clair signup lets residents choose a warning route for their household. Review the contact information and delivery methods you provide, and check that your devices can receive them. Decide where each person will go when a warning arrives and identify a backup if the first route is blocked. Take a sketch and the available design documents to the office so staff can identify questions specific to your proposal."
+        ],
+        [
+          "Discuss the proposed work with inspection",
+          "Moody lists its Building/Inspections Department at 670 Park Avenue, Suite 108. Describe the proposed location and ask which plans, permits and inspections are needed. Request the applicable building code and ICC 500 editions, then compare the city’s requirements with the installer’s written scope before signing. Bring a sketch and note any questions about the entrance or foundation when you contact the city office."
+        ]
+      ],
+      "faq": [
+        [
+          "How do I register a private shelter in Moody?",
+          "St. Clair announced a registry in September 2025. Call its emergency management office to confirm the current process and the information needed."
+        ],
+        [
+          "Why tell emergency management where the shelter is?",
+          "The information can help first responders know where to look if occupants are trapped. Ask the county how to keep the record current."
+        ],
+        [
+          "Where can I ask about a city permit?",
+          "Contact the Building/Inspections Department through the office link in the box. Bring the proposed location and ask which documents it needs."
+        ]
+      ],
+      "nearby": [
+        "Leeds",
+        "Trussville",
+        "Pinson"
+      ],
+      "service": "above-ground-safe-rooms"
+    }
+  },
+  "faq": [
+    [
+      "Which shelter type is right for my home?",
+      "That depends on your household, available space, accessibility, site conditions, and budget. Ask an installer to compare the options after assessing your property."
+    ],
+    [
+      "Do I need a permit?",
+      "Requirements depend on the project and jurisdiction. FEMA says to contact your local building official about building code requirements; ask the city or county permit office what permits and inspections apply."
+    ],
+    [
+      "What standards should I ask about?",
+      "Ask your installer which standards, such as FEMA P-361 and ICC 500, apply to the shelter and installation. Request documentation and verify it independently."
+    ],
+    [
+      "Who will contact me?",
+      "Your information is shared with a partner installer who may contact you about your request. This site is an independent referral service and does not perform installations."
+    ],
+    [
+      "How should I compare installers?",
+      "Ask for a written scope, schedule, and itemized estimate. Verify the installer's license and insurance, and clarify permits, site preparation, and maintenance."
+    ],
+    [
+      "Does FEMA approve shelters or installers?",
+      "FEMA does not approve, certify, endorse or recommend contractors, firms or products. Verify claims through independent testing or engineering analysis."
+    ],
+    [
+      "Is an above-ground safe room as safe as an underground one?",
+      "FEMA says an above-ground safe room meeting all FEMA P-361 requirements is just as safe as an in-ground safe room."
+    ],
+    [
+      "What do FEMA P-320, P-361 and ICC 500 mean?",
+      "FEMA P-320 is residential safe room guidance; P-361 covers residential and community safe rooms. ICC 500 sets minimum storm shelter design and construction requirements."
+    ],
+    [
+      "Is there an Alabama tax credit?",
+      "AEMA describes a credit for qualifying shelters at a primary residence, subject to its documentation, timing and other requirements. Check the current AEMA page before relying on it."
+    ],
+    [
+      "Can I register my shelter?",
+      "ShelbyALerts asks about a personal home shelter during signup. St. Clair County announced a private shelter registry in September 2025; call to confirm current registration. We found no private registry for Jefferson County; ask its EMA."
+    ],
+    [
+      "Where can I go if I do not have a shelter?",
+      "NWS recommends a basement or an interior room on the lowest floor of a sturdy building, away from windows. Check community shelter information early; Jefferson County EMA says these shelters have limited capacity."
+    ],
+    [
+      "What is the difference between a tornado watch and warning?",
+      "NWS says a watch means tornadoes are possible in and near the watch area. A warning means a tornado has been sighted or indicated by radar and danger is imminent."
+    ],
+    [
+      "Is there a local rebate or grant?",
+      "We did not find a current rebate or grant for individual home shelters in Jefferson, Shelby or St. Clair County as of December 8, 2026. Ask your county EMA."
+    ]
+  ],
+  "legalPages": {
+    "privacy": "<h2>Privacy Policy (Effective {date})</h2><h3>Who we are</h3><p>This site is operated by {operator} (\"we\") under the name Birmingham Storm Shelters. We're an independent referral service, not an installer. Contact: {email}.</p><h3>What we collect</h3><ul><li>From the quote form: your name, phone number, ZIP code, service choice, whether you checked the call and text consent box, and the date, time and page of your submission.</li><li>From phone calls: when you call our tracking number, our call-tracking provider records your phone number, the date, time and length of the call and, if recording is on, a recording of the call.</li><li>Automatically: basic technical data such as your browser, device and pages visited, through our hosting provider and, if enabled, Google Analytics. Google reCAPTCHA checks for spam on our form.</li></ul><h3>How we use it</h3><p>To respond to your request, connect you with an installer, keep records of your consent, prevent spam and fraud, check call and lead quality, and improve the site.</p><h3>Who we share it with</h3><ul><li>Our partner installer: We share your request, and recordings of your call, with {partner}, an independent installer that pays us a referral fee. Once they have your information, their own privacy practices apply. We don't otherwise sell or rent your information.</li><li>Service providers who run the site for us: Netlify (hosting and forms), {provider} (phone calls), and Google (Analytics and reCAPTCHA, under Google's privacy policy).</li><li>When the law requires it, or to protect our rights.</li></ul><h3>Texts and calls</h3><p>You can opt out of texts at any time by replying STOP, or opt out of any calls or texts by emailing us. We'll pass your request to the installer within 10 business days.</p><h3>How long we keep it</h3><p>Form submissions and consent records: up to 5 years, to prove consent and resolve disputes. Call recordings: up to 12 months. Analytics data: under our Google Analytics retention setting (14 months). After that, we delete it.</p><h3>Your choices</h3><p>Email {email} to ask what we have about you, or to correct or delete it. We'll respond within 30 days and forward deletion requests to the installer we shared your information with. Please don't send sensitive information through the form.</p><h3>Children</h3><p>This site is for adults. We don't knowingly collect information from children under 13.</p><h3>Security</h3><p>We use reasonable safeguards, but no method of sending or storing data is completely secure.</p><h3>Changes</h3><p>We'll post updates here with a new effective date.</p>",
+    "terms": "<h2>Terms of Use (Effective {date})</h2><p>{disclosure}</p><ol><li><strong>Referral service only.</strong> {operator} runs this site as an independent referral service. We aren't a contractor. We don't sell, install, inspect, test or certify shelters, and we don't do any work on your property.</li><li><strong>Referral fees and no endorsement.</strong> Installers pay us a fee for referrals. A referral isn't an endorsement, warranty or guarantee of any installer's license, insurance, workmanship, pricing, availability or products. Any contract is strictly between you and the installer.</li><li><strong>Your responsibility.</strong> Before hiring, verify the installer's Alabama license (for example, through the <a href=\"https://hblb.alabama.gov/https-alhobv7prod-glsuite-us-glsuiteweb-clients-alhob-public-licenseesearch-aspx/\">Alabama Home Builders Licensure Board's licensee search</a>), insurance, permits and product documentation, and get a written contract.</li><li><strong>Communications.</strong> Calls and texts are covered by the consent you choose on our form and by our <a href=\"/privacy/\">Privacy Policy</a>. Reply STOP to stop texts.</li><li><strong>Information only.</strong> Site content, including cost and tax-credit information, is general information. It isn't engineering, legal or tax advice, and it may be out of date. Confirm details with the installer, your local permit office, AEMA and a tax professional.</li><li><strong>No warranties; limit of liability.</strong> The site is provided \"as is.\" To the extent the law allows, we aren't liable for any installer's acts or omissions, or for indirect or consequential damages arising from use of the site.</li><li><strong>Governing law.</strong> Alabama law governs these terms.</li><li><strong>Contact:</strong> {email}.</li></ol>",
+    "tax": "<div class=\"notice\"><h2>At a glance</h2><p>The credit is the lesser of $3,000 or 50% of what you paid to buy and install a qualifying shelter, minus any costs covered by insurance, grants or other programs. It applies to your primary residence in Alabama. AEMA requires designs meeting FEMA P-320 (March 2021), FEMA P-361 (April 2021) and ICC 500 (2020), with engineer-sealed documentation. Apply to AEMA in the same calendar year as installation.</p></div><h2>1. How much</h2><p>The credit can lower your Alabama income tax to zero, but it isn't refunded beyond that and can't be carried to another year. The state caps the program at $2 million a year for all taxpayers combined.</p><h2>2. What qualifies</h2><p>AEMA's current page lists shelters installed on or after January 1, 2026. Ask your installer for the documentation AEMA requires and verify it independently.</p><h2>3. Deadlines and application</h2><p>Apply to AEMA in the same calendar year your shelter is installed. AEMA issues a certificate, and you then file a credit claim through My Alabama Taxes before filing your return. The credit currently runs through the 2028 tax year. Confirm dates with AEMA.</p><h2>4. Before you buy</h2><p>You can send your complete set of engineered drawings to <a href=\"mailto:sheltertaxcredit@ema.alabama.gov\">sheltertaxcredit@ema.alabama.gov</a> to check that the shelter meets the standards before you buy. You can also call 205-280-2200.</p><h2>5. Grants and rebates</h2><p>We couldn't find any current grant or rebate for individual home shelters in Jefferson or Shelby County as of December 4, 2026. FEMA money for home safe rooms usually appears only after a federal disaster declaration, through local governments. Check with Jefferson County EMA (205-254-2039) or Shelby County EMA (205-669-3999).</p><h2>Official sources</h2><ul><li><a href=\"https://ema.alabama.gov/resources/alabama-storm-shelter-tax-credit/\">Alabama Emergency Management Agency</a></li><li><a href=\"https://www.revenue.alabama.gov/tax-incentives/storm-shelter-tax-credit/\">Alabama Department of Revenue</a></li><li><a href=\"https://alison.legislature.state.al.us/code-of-alabama?section=40-18-111\">Alabama Code §40-18-111</a></li><li><a href=\"https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2024RS/HB380-enr.pdf\">Act 2024-223 / HB380</a></li><li><a href=\"https://www.fema.gov/emergency-managers/risk-management/building-science/safe-rooms/funding\">FEMA safe room funding</a></li></ul>"
+  },
+  "costGuide": {
+    "sections": [
+      [
+        "Key takeaways",
+        "This page gives no prices because prices depend on the site and the installer. Get itemized written estimates from more than one installer.",
+        "Compare the shelter design, site preparation, documentation, permits and access in each proposal. A tax credit may offset eligible costs if you meet AEMA’s requirements."
+      ],
+      [
+        "What drives the price of a shelter",
+        "The type and location of a proposed shelter affect the work described in an estimate. FEMA discusses rooms inside a home, garage or carport as well as detached or adjacent rooms; an in-ground room has different water and anchoring considerations from an above-ground room. Ask each installer to describe the actual proposed placement.",
+        "Site conditions matter. FEMA recommends grading away from an in-ground entrance, a sump pump to remove groundwater or stormwater, and anchoring that resists buoyancy. Above-ground rooms need anchoring against sliding and overturning. Ask how slope, drainage, flooding and groundwater will be evaluated and addressed.",
+        "FEMA does not support a safe room where floodwater could endanger occupants and says shelters are not allowed in floodways. Ask local emergency management, floodplain management or your building official whether the site floods. Do not occupy a shelter in an area that floods during anticipated flooding.",
+        "Foundations and slabs also deserve a line in the scope. FEMA says the foundation must resist loads transferred through wall anchors. Before an existing slab supports a prefabricated room, a registered design professional should evaluate it; if it does not meet the manufacturer’s specifications, it may need to be cut out and replaced.",
+        "FEMA says vendor compliance claims should be verified through independent testing or engineering analysis. Depending on the applicable code, a permit application may need signed and sealed construction documents unless a prefabricated unit is listed and labeled to show ICC 500 compliance. Door assemblies must be listed and labeled. Ask what documents are included.",
+        "Contact your local building official about code requirements, permits and inspections, as FEMA recommends. Ask the installer to identify the permit and inspection work in the estimate and confirm the requirements with the official."
+      ],
+      [
+        "Access and the household",
+        "A low price is not the only question to ask. Consider whether each person can reach and enter the proposed room, including people with physical limits. FEMA identifies above-ground placement as an option when physical access or a high groundwater table makes an in-ground room impractical.",
+        "For an exterior safe room, FEMA says occupants must leave the house and reach it before dangerous conditions arrive. ICC 500 requires a residential safe room opening within 150 feet of travel from the nearest residence entrance. Ask how the proposed route and distance were assessed."
+      ],
+      [
+        "Alabama tax credit and documentation",
+        "According to AEMA and the Alabama Department of Revenue, the state income tax credit is the lesser of $3,000 or 50% of qualifying construction, acquisition and installation costs for a shelter at a primary residence. Costs reimbursed or expected to be reimbursed by other grants or government subsidies are excluded.",
+        "The credit cannot reduce tax liability below zero; it is not refundable or transferable and cannot be carried forward. The statewide annual cap is $2,000,000. AEMA says the credit is available through the 2028 tax year for qualifying shelters installed on or after January 1, 2026.",
+        "AEMA names FEMA P-320 March 2021, P-361 April 2021 and ICC 500-2020 and requires engineered design drawings. Apply to AEMA in the same calendar year as installation. Its required documents include a specification sheet with an engineer seal dated 2021 or later, proof of primary residence and a zero-balance invoice.",
+        "AEMA issues a certificate; then a credit claim is filed through My Alabama Taxes before the return. You can send your complete set of engineered drawings to sheltertaxcredit@ema.alabama.gov to check that the shelter meets the standards before you buy. Confirm current rules and your eligibility with AEMA and a tax professional."
+      ],
+      [
+        "Compare written estimates",
+        "Ask each installer to itemize the proposed shelter, site preparation, foundation, anchoring, door, documents, permits and inspections. Ask what is excluded and how any changes will be documented. An itemized scope helps you compare the work rather than just a total.",
+        "We did not find a current rebate or grant for individual home shelters in Jefferson, Shelby or St. Clair County as of December 8, 2026. Ask your county EMA. Our referral service connects customers with independent installers; make your own choice and verify the proposal."
+      ]
+    ],
+    "faq": [
+      [
+        "How much will a shelter cost?",
+        "This page gives no prices because prices depend on the site and installer. Get itemized written estimates from more than one installer."
+      ],
+      [
+        "Does an existing slab always work?",
+        "FEMA says a registered design professional should evaluate an existing slab before it supports a prefabricated room. It may need replacement if it does not meet manufacturer specifications."
+      ],
+      [
+        "What credit can a qualifying homeowner claim?",
+        "AEMA says the credit is the lesser of $3,000 or 50% of qualifying costs, subject to exclusions and other rules."
+      ],
+      [
+        "When should I apply for the Alabama credit?",
+        "AEMA says to apply in the same calendar year the shelter is installed. You can send your complete set of engineered drawings to sheltertaxcredit@ema.alabama.gov to check that the shelter meets the standards before you buy."
+      ],
+      [
+        "Who determines permit requirements?",
+        "FEMA recommends contacting your local building official about building code requirements. Ask about permits and inspections for the proposed work."
+      ]
+    ]
+  }
+}

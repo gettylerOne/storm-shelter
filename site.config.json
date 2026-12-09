@@ -1,0 +1,338 @@
+{
+  "_TODO": "Replace tracking phone placeholders, confirm domain, and fill verified partner credentials before launch.",
+  "indexing": false,
+  "brand": "Birmingham Storm Shelters",
+  "niche": "storm shelters and safe rooms",
+  "domain": "birminghamstormshelters.com",
+  "colors": {
+    "ink": "#0e1a22",
+    "muted": "#42525b",
+    "primary": "#0e1a22",
+    "primaryText": "#ffffff",
+    "accent": "#f2a900",
+    "accentText": "#0e1a22",
+    "surface": "#f6f1e7",
+    "white": "#ffffff",
+    "footerFine": "#e6e5df"
+  },
+  "fontStack": "'Public Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif",
+  "ga4": {
+    "enabled": false,
+    "measurementId": "G-XXXXXXXXXX"
+  },
+  "recaptcha": {
+    "enabled": true
+  },
+  "partnerInstaller": {
+    "name": "[PARTNER LEGAL NAME]",
+    "licenseNumber": "",
+    "licenseAuthority": "",
+    "verifiedOn": "",
+    "insuranceVerifiedOn": ""
+  },
+  "services": [
+    {
+      "name": "Underground storm shelters",
+      "slug": "underground-storm-shelters",
+      "content": "underground",
+      "icon": "underground",
+      "blurb": "Explore a below-ground shelter for your property."
+    },
+    {
+      "name": "Garage-floor shelters",
+      "slug": "garage-floor-shelters",
+      "content": "garage",
+      "icon": "garage",
+      "blurb": "Consider a shelter built into your garage floor."
+    },
+    {
+      "name": "Above-ground safe rooms",
+      "slug": "above-ground-safe-rooms",
+      "content": "above-ground",
+      "icon": "room",
+      "blurb": "Compare safe room options close to home."
+    },
+    {
+      "name": "Community and business shelters",
+      "slug": "community-business-shelters",
+      "content": "community",
+      "icon": "community",
+      "blurb": "Plan shared shelter space for a group or workplace."
+    }
+  ],
+  "cities": [
+    "Hoover",
+    "Vestavia Hills",
+    "Mountain Brook",
+    "Homewood",
+    "Trussville",
+    "Pelham",
+    "Alabaster",
+    "Helena",
+    "Gardendale",
+    "Bessemer",
+    "Irondale",
+    "Leeds",
+    "Center Point",
+    "Pinson",
+    "Moody"
+  ],
+  "copy": {
+    "disclosure": "{brand} is an independent referral service, not a contractor. We don't sell, install, inspect, test or certify storm shelters or safe rooms. When you contact us, we connect you with an independent local installer, and that installer pays us a referral fee. We don't endorse or guarantee any installer, product, price or result. Check the installer's license and insurance and get a written contract before you hire.",
+    "homeTitle": "Storm shelters and safe rooms in the Birmingham area",
+    "homeLead": "No cost to you. You're never required to hire the installer.",
+    "formTitle": "Request a quote",
+    "formNote": "Takes about 30 seconds.",
+    "formReferral": "Independent referral service, not an installer. Installers pay us for referrals. No cost to you, no obligation.",
+    "formSubmit": "Request my quote",
+    "whyTitle": "Why use us",
+    "whyCells": [
+      [
+        "Free to use",
+        "You pay nothing for our matching service, and you're never obligated to hire."
+      ],
+      [
+        "A local installer",
+        "We connect you with an installer that serves your part of the Birmingham area."
+      ],
+      [
+        "Know what to ask",
+        "Use our checklist to compare any installer before you sign."
+      ],
+      [
+        "Straight information",
+        "No ratings or badges we can't back up, just plain facts and official sources."
+      ]
+    ],
+    "checklistTitle": "What to ask any installer",
+    "checklist": [
+      "Standards: Can you show documentation, such as engineer-sealed drawings or a third-party test report, that this shelter's design meets FEMA P-361 and ICC 500? Which editions? Check the documents yourself.",
+      "Tax credit: Does this shelter have the documentation the Alabama EMA requires for the state storm shelter tax credit? You can send your complete set of engineered drawings to sheltertaxcredit@ema.alabama.gov to check that the shelter meets the standards before you buy.",
+      "Anchoring: How will the shelter be anchored, and is that anchoring part of the tested or engineered design?",
+      "Permits: Who pulls the permit and schedules any inspections with my city?",
+      "License and insurance: What's your Alabama license number, and can I see your certificate of insurance? (Check the license on the Home Builders Licensure Board's licensee search.)",
+      "Warranty: What does the warranty cover, for how long, and who honors it?",
+      "Registration: How can I let local emergency responders know I have a shelter? (In Shelby County, you can note a home shelter in ShelbyALerts. In Jefferson County, ask Jefferson County EMA.)"
+    ],
+    "costTitle": "What affects the price",
+    "costCards": [
+      [
+        "Size",
+        "Capacity and the space needed can affect the project."
+      ],
+      [
+        "Type",
+        "Compare underground shelters, garage-floor shelters and safe rooms."
+      ],
+      [
+        "Soil and rock",
+        "Ground conditions can affect excavation and site preparation."
+      ],
+      [
+        "Access",
+        "Equipment routes and delivery access influence the work required."
+      ],
+      [
+        "Permits",
+        "Ask which permits and inspections apply to your project."
+      ]
+    ],
+    "costCta": "Request a quote",
+    "thankTitle": "Thanks, we've received your request. {partner}, an independent local installer, may call or text you about it.",
+    "thankSteps": [
+      "Your request is shared with a partner installer.",
+      "The installer can contact you to discuss your property and needs.",
+      "Review your options and decide what works for you."
+    ],
+    "thankCall": "Prefer to talk now? Call",
+    "checklistIntro": "We don't test, approve or certify shelters. Use these questions with any installer, including the one we connect you with.",
+    "consent": "I agree that Birmingham Storm Shelters and {partner} may call and text me at the phone number I entered about my storm shelter request, including with automated technology and prerecorded or artificial voice messages. Consent isn't required to request a quote or buy anything. Message frequency varies. Message and data rates may apply. Reply STOP to opt out or HELP for help.",
+    "sharing": "When you submit, we share your name, phone number, ZIP code and service choice with {partner}, an independent installer that pays us for referrals, so they can respond to your request. See our",
+    "recording": "Calls may be recorded and shared with the installer for quality and to follow up on your request.",
+    "ctaDisclosure": "We're a referral service. We connect you with independent local storm shelter installers and don't install shelters ourselves."
+  },
+  "legal": {
+    "operator": "Tyler Bishop d/b/a Birmingham Storm Shelters",
+    "privacyEmail": "privacy@birminghamstormshelters.com",
+    "effectiveDate": "December 6, 2026",
+    "callTrackingProvider": "[CALL-TRACKING PROVIDER]"
+  },
+  "redirectDomains": [
+    "stormsheltersbirmingham.com",
+    "www.stormsheltersbirmingham.com"
+  ],
+  "phone": {
+    "display": "(205) 538-2495",
+    "confirmed": false
+  },
+  "contentUpdated": "2026-12-08",
+  "cityCounties": {
+    "Hoover": [
+      "Jefferson",
+      "Shelby"
+    ],
+    "Vestavia Hills": [
+      "Jefferson",
+      "Shelby"
+    ],
+    "Mountain Brook": [
+      "Jefferson"
+    ],
+    "Homewood": [
+      "Jefferson"
+    ],
+    "Trussville": [
+      "Jefferson",
+      "St. Clair"
+    ],
+    "Bessemer": [
+      "Jefferson"
+    ],
+    "Pelham": [
+      "Shelby"
+    ],
+    "Alabaster": [
+      "Shelby"
+    ],
+    "Helena": [
+      "Jefferson",
+      "Shelby"
+    ],
+    "Gardendale": [
+      "Jefferson"
+    ],
+    "Irondale": [
+      "Jefferson"
+    ],
+    "Leeds": [
+      "Jefferson",
+      "St. Clair",
+      "Shelby"
+    ],
+    "Center Point": [
+      "Jefferson"
+    ],
+    "Pinson": [
+      "Jefferson"
+    ],
+    "Moody": [
+      "St. Clair"
+    ]
+  },
+  "countyResources": {
+    "Jefferson": {
+      "alertName": "JeffCoALert",
+      "alertUrl": "https://public.alertsense.com/SignUp/?RegionId=2273",
+      "emaName": "Jefferson County EMA",
+      "emaPhone": "205-254-2039",
+      "emaPageUrl": "https://www.jeffcoema.org/storm-shelters",
+      "shelterNote": "Community shelters are managed by local jurisdictions; use the JCEMA storm shelter locator.",
+      "registrationNote": "We did not find a private-shelter registry; ask JCEMA about current options."
+    },
+    "Shelby": {
+      "alertName": "ShelbyALerts",
+      "alertUrl": "https://www.shelbyal.com/994",
+      "emaName": "Shelby County EMA",
+      "emaPhone": "205-669-3999",
+      "emaPageUrl": "https://www.shelbyal.com/994",
+      "shelterNote": "Use the county list to find community shelters.",
+      "registrationNote": "ShelbyALerts signup asks whether you have a personal shelter at home."
+    },
+    "St. Clair": {
+      "alertName": "Alert St Clair",
+      "alertUrl": "https://public.alertsense.com/SignUp?RegionId=2275",
+      "emaName": "St. Clair County EMA",
+      "emaPhone": "205-884-6800",
+      "emaPageUrl": "https://ema.alabama.gov/contact/county-contacts/",
+      "shelterNote": "Call the county EMA for community shelter information.",
+      "registrationNote": "A private-shelter registry was announced in September 2025; call to confirm how to register today."
+    }
+  },
+  "cityResources": {
+    "Hoover": {
+      "office": "Inspection Services",
+      "officeUrl": "https://hooveralabama.gov/1274/Inspection-Services"
+    },
+    "Vestavia Hills": {
+      "office": "Building Safety",
+      "officeUrl": "https://vhal.org/departments/building-safety/",
+      "note": "The city's page lists the 2021 International Building Code; confirm what applies to your project."
+    },
+    "Mountain Brook": {
+      "office": "Building Inspections",
+      "officeUrl": "https://www.mtnbrook.org/1397/Building-Inspections"
+    },
+    "Homewood": {
+      "office": "Inspections & Permits",
+      "officeUrl": "https://www.cityofhomewood.com/Inspections-Permits"
+    },
+    "Trussville": {
+      "office": "Inspections",
+      "officeUrl": "https://trussville.org/business/inspections/",
+      "phone": "(205) 655-5483",
+      "address": "5540 Trussville Clay Road"
+    },
+    "Bessemer": {
+      "office": "Building permit requirements",
+      "officeUrl": "https://bessemeral.org/business/business-licenses-forms",
+      "note": "The city's page lists the 2015 International Building Code suite; confirm what applies to your project."
+    },
+    "Pelham": {
+      "office": "Permit Procedures & Applications",
+      "officeUrl": "https://pelhamalabama.gov/165/Permit-Procedures-Applications",
+      "note": "The city's page lists the 2021 International Building Code and International Residential Code; confirm what applies to your project."
+    },
+    "Alabaster": {
+      "office": "Building and Engineering Services",
+      "officeUrl": "https://cityofalabaster.com/178/Building-and-Engineering-Services"
+    },
+    "Helena": {
+      "office": "Building, Planning & Community Development",
+      "officeUrl": "https://www.cityofhelena.org/building-planning-and-development/",
+      "phone": "(205) 663-2161",
+      "address": "City Hall, 10 Jack Gray Way"
+    },
+    "Gardendale": {
+      "office": "Inspections & Permitting",
+      "officeUrl": "https://www.gardendale.gov/inspections-permitting",
+      "phone": "(205) 631-1708",
+      "address": "925 Main Street"
+    },
+    "Irondale": {
+      "office": "Inspections",
+      "officeUrl": "https://cityofirondaleal.gov/departments/inspections/",
+      "phone": "(205) 769-0692",
+      "address": "1801 Crestwood Boulevard"
+    },
+    "Leeds": {
+      "office": "Building Safety",
+      "officeUrl": "https://leedsalabama.gov/487/Building-Safety"
+    },
+    "Center Point": {
+      "office": "Inspection Services",
+      "officeUrl": "https://www.cityofcenterpoint.org/212/Inspection-Services",
+      "phone": "205-854-4617",
+      "address": "2209 Center Point Parkway",
+      "note": "The city's page lists 2015 ICC codes; confirm what applies to your project."
+    },
+    "Pinson": {
+      "office": "Permit application forms",
+      "officeUrl": "https://pinsonal.gov",
+      "phone": "205-680-5556"
+    },
+    "Moody": {
+      "office": "Inspection",
+      "officeUrl": "https://www.moodyalabama.gov/departments/inspection",
+      "address": "Building/Inspections Department, 670 Park Avenue, Suite 108"
+    }
+  },
+  "ownerNote": {
+    "approved": false,
+    "signature": "Tyler",
+    "text": [
+      "Like everybody around here, we know the feeling when the sirens start.",
+      "I started this because finding a storm shelter installer you can trust shouldn't be a guessing game. I don't build shelters. This is a referral service: you tell us what you need, and we connect you with an independent local installer who does the work.",
+      "Ask them the hard questions on this page."
+    ]
+  }
+}

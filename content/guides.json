@@ -1,0 +1,746 @@
+[
+  {
+    "slug": "shelter-types",
+    "title": "Storm shelter types: underground, garage and above-ground",
+    "summary": "Compare underground, garage, above-ground and community shelter options, including access, flooding and questions to ask.",
+    "intro": "A shelter choice begins with where people can reach it and what the site can support. FEMA guidance and local emergency management resources can help you compare the options.",
+    "sections": [
+      {
+        "h": "Key takeaways",
+        "paragraphs": [],
+        "bullets": [
+          "FEMA says an above-ground safe room meeting all P-361 requirements is as safe as an in-ground one.",
+          "Consider flooding, groundwater, anchoring and the route to the entrance.",
+          "Community shelters have limited capacity and must be reached before the storm arrives.",
+          "Ask for the documents and site assessment behind any proposal."
+        ]
+      },
+      {
+        "h": "Underground and garage-floor options",
+        "paragraphs": [
+          "FEMA describes an in-ground safe room as surrounded by soil on all sides. A basement safe room is not necessarily in-ground under that definition. A garage-floor shelter is another placement to discuss, including how people will reach its opening.",
+          "FEMA recommends grading the ground away from an in-ground entrance to keep stormwater out and recommends a sump pump inside to remove groundwater or stormwater. Anchoring must resist buoyancy from rising groundwater. Ask how the proposed design addresses each condition at your site.",
+          "FEMA does not support a safe room where floodwater could endanger occupants. Ask local emergency management, floodplain management or your building official whether the location floods, and do not occupy a room in an area that floods during anticipated flooding."
+        ],
+        "bullets": []
+      },
+      {
+        "h": "Above-ground rooms",
+        "paragraphs": [
+          "FEMA says an above-ground safe room that meets all FEMA P-361 requirements is just as safe as an in-ground safe room. Above-ground rooms must be anchored against sliding and overturning and are required to undergo rigorous debris-impact testing. Ask how the room and its door are documented.",
+          "A room can be inside a house, garage or carport, or outside as a detached or adjacent structure. FEMA identifies above-ground placement as an option when flooding, a naturally high groundwater table or physical limits make an in-ground location impractical. The choice still needs a site-specific review.",
+          "For a prefabricated room on an existing slab, FEMA says a registered design professional should evaluate the slab first. The foundation must resist loads from wall anchors; if the slab does not meet manufacturer specifications, it may need replacement."
+        ],
+        "bullets": []
+      },
+      {
+        "h": "The route matters",
+        "paragraphs": [
+          "Think through the route for everyone who may use the room, including anyone with physical limits. Ask to see how the entrance opens and how the proposed location relates to the home. Discuss access before choosing an exterior location.",
+          "FEMA explains that an exterior room requires occupants to leave the house and reach it before wind, debris, large hail and torrential rain. ICC 500 requires the access opening of a residential safe room to be within 150 feet of travel from the nearest entrance of the residence. Ask the installer how that distance was measured."
+        ],
+        "bullets": []
+      },
+      {
+        "h": "Community shelters",
+        "paragraphs": [
+          "Jefferson County EMA says community shelters are managed by local jurisdictions, have limited capacity and are not built for prolonged comfort. They are an option for people who can get there before a storm arrives. Check the county locator and local opening information before relying on a location.",
+          "The National Weather Service says a mobile home is not safe during a tornado. Make a plan to reach a substantial shelter early; do not wait until dangerous weather blocks the route. Compare the household plan with the local alert information available for your address."
+        ],
+        "bullets": []
+      },
+      {
+        "h": "Compare the proposal",
+        "paragraphs": [
+          "Ask what standard and edition the installer proposes, what the door label shows, and who will evaluate the foundation. FEMA says compliance claims should be verified through independent testing or engineering analysis. Ask the local building official about requirements before work begins.",
+          "Use the comparison below to structure a conversation, not to rank shelter types. The right questions depend on access, the proposed site and the documents for the particular design."
+        ],
+        "bullets": []
+      }
+    ],
+    "faq": [
+      [
+        "Is above-ground as safe as underground?",
+        "FEMA says an above-ground safe room meeting all P-361 requirements is just as safe as an in-ground room."
+      ],
+      [
+        "Can an exterior room be any distance from the house?",
+        "FEMA says ICC 500 limits travel distance from the nearest residence entrance to the access opening to 150 feet."
+      ],
+      [
+        "Should an in-ground room have a sump pump?",
+        "FEMA recommends a sump pump inside to remove groundwater or stormwater and says anchoring must resist buoyancy."
+      ],
+      [
+        "Can I rely on a community shelter during a tornado?",
+        "Jefferson County EMA says community shelters have limited capacity and are for people who can get there before the storm arrives. Check local opening information."
+      ]
+    ],
+    "sources": [
+      {
+        "label": "FEMA, Taking Shelter from the Storm (P-320)",
+        "url": "https://www.fema.gov/sites/default/files/documents/fema_taking-shelter-from-the-storm_p-320.pdf"
+      },
+      {
+        "label": "FEMA, Residential Safe Room Flood Siting Fact Sheet",
+        "url": "https://www.fema.gov/sites/default/files/documents/fema_residential-safe-room-flood_fact-sheet_2025.pdf"
+      },
+      {
+        "label": "Jefferson County EMA, Storm Shelters",
+        "url": "https://www.jeffcoema.org/storm-shelters"
+      },
+      {
+        "label": "National Weather Service, What to Do During a Tornado",
+        "url": "https://www.weather.gov/safety/tornado-during"
+      }
+    ],
+    "related": [
+      "fema-p-320-icc-500",
+      "installer-questions",
+      "tornado-checklist"
+    ],
+    "table": {
+      "caption": "Shelter placement comparison",
+      "headers": [
+        "Type",
+        "What it is",
+        "Points to consider",
+        "Questions to ask"
+      ],
+      "rows": [
+        [
+          "In-ground",
+          "Surrounded by soil",
+          "Drainage, groundwater and entrance",
+          "How are water and buoyancy addressed?"
+        ],
+        [
+          "Garage-floor",
+          "Opening in the garage floor",
+          "Access, slab and site conditions",
+          "How will the opening be reached?"
+        ],
+        [
+          "Above-ground",
+          "Inside or outside the home",
+          "Anchoring, slab and access",
+          "What foundation and door documents apply?"
+        ],
+        [
+          "Community",
+          "Shared shelter managed locally",
+          "Capacity and early travel",
+          "When is it open and who manages it?"
+        ]
+      ]
+    },
+    "links": [
+      [
+        "Underground storm shelters",
+        "/services/underground-storm-shelters/"
+      ],
+      [
+        "Garage-floor shelters",
+        "/services/garage-floor-shelters/"
+      ],
+      [
+        "Above-ground safe rooms",
+        "/services/above-ground-safe-rooms/"
+      ],
+      [
+        "Community and business shelters",
+        "/services/community-business-shelters/"
+      ]
+    ]
+  },
+  {
+    "slug": "fema-p-320-icc-500",
+    "title": "What FEMA P-320, P-361 and ICC 500 mean for your shelter",
+    "summary": "Understand FEMA P-320, P-361 and ICC 500, their editions, and the documents to request when planning a residential safe room.",
+    "intro": "A standard name in a proposal is a starting point. Ask which edition applies and request the documents that support the stated design.",
+    "sections": [
+      {
+        "h": "Key takeaways",
+        "paragraphs": [],
+        "bullets": [
+          "FEMA P-320 provides residential guidance; P-361 also addresses community safe rooms.",
+          "ICC 500 sets minimum design and construction requirements for storm shelters.",
+          "The current FEMA editions differ from those named on Alabama’s tax credit page.",
+          "FEMA does not approve or certify contractors or products; verify claims and documentation."
+        ]
+      },
+      {
+        "h": "Three documents, different roles",
+        "paragraphs": [
+          "FEMA P-320 is guidance for residential safe rooms in one- and two-family dwellings. It includes prescriptive design plans for site-built rooms. FEMA says those plans are not a substitute for involving a licensed design professional.",
+          "FEMA P-361 provides guidance for both residential and community safe rooms and supplies FEMA funding criteria. ICC 500 is the consensus standard for the design and construction of storm shelters; it sets minimum requirements and is referenced in the International Building Code and International Residential Code.",
+          "FEMA defines a safe room as a hardened structure built to its criteria for near-absolute protection in extreme winds. FEMA describes this as a very high probability of protecting occupants from injury or death, rather than a promise about any particular product."
+        ],
+        "bullets": []
+      },
+      {
+        "h": "Which edition applies?",
+        "paragraphs": [
+          "FEMA lists P-320 Sixth Edition and P-361 Fifth Edition from 2024, and ICC 500-2023 as current editions. FEMA says P-361 began in 2000 and was updated in 2008, 2015, 2021 and 2024; ICC 500 began in 2008 and was updated in 2014, 2020 and 2023. The age of an existing shelter affects which criteria applied when it was built.",
+          "AEMA’s tax credit page instead names FEMA P-320 March 2021, P-361 April 2021 and ICC 500-2020. Follow AEMA’s page for credit requirements and ask your local building official which code and permit requirements apply. Do not assume the newest named edition answers both questions.",
+          "If you are considering the credit, You can send your complete set of engineered drawings to sheltertaxcredit@ema.alabama.gov to check that the shelter meets the standards before you buy. Ask what documentation the installer will provide and check that documentation with AEMA rather than relying on an abbreviated statement in a proposal."
+        ],
+        "bullets": []
+      },
+      {
+        "h": "Capacity and wind design",
+        "paragraphs": [
+          "FEMA’s flood siting fact sheet describes a residential safe room as serving dwelling units with a design occupant capacity of 16 or fewer. Ask how the proposed room’s capacity is documented and whether it fits the people who would use it.",
+          "FEMA’s residential funding criterion uses a 250 mph tornado design wind speed. This is a design criterion, not a guarantee about a particular storm or product. Ask the design professional what criteria and edition were used for the proposed room."
+        ],
+        "bullets": []
+      },
+      {
+        "h": "What compliance documentation looks like",
+        "paragraphs": [
+          "FEMA says vendor claims of compliance with FEMA and ICC criteria should be verified through independent testing or engineering analysis. Impact-protective systems, including door assemblies, must be listed and labeled to show ICC 500 compliance. Ask to see the label and the documents supporting the particular unit.",
+          "FEMA says ICC 500-2023 and the 2021 and 2024 International Residential Code require signed and sealed construction documents with each residential shelter permit application unless a prefabricated shelter is listed and labeled to show ICC 500 compliance. The applicable local code and permit process should be confirmed with the building official.",
+          "FEMA does not approve, certify, endorse or recommend contractors, firms or products, and says they may not claim FEMA approval or FEMA certification. Treat such a claim as a reason to ask for independent evidence. FEMA does not verify design calculations or products."
+        ],
+        "bullets": []
+      },
+      {
+        "h": "What to ask for",
+        "paragraphs": [],
+        "bullets": [
+          "Which standards and editions are used for this proposal and for the local permit?",
+          "Is this a listed and labeled prefabricated unit, or are signed and sealed construction documents provided?",
+          "Where is the door assembly label, and which ICC 500 edition does it identify?",
+          "What independent testing or engineering analysis supports the compliance claim?",
+          "Who will discuss the permit and foundation with the local building official?"
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "Does FEMA approve shelter companies?",
+        "FEMA does not approve or certify contractors, firms or products. Ask for independent evidence supporting their claims."
+      ],
+      [
+        "Which documents does the Alabama credit name?",
+        "AEMA names P-320 March 2021, P-361 April 2021 and ICC 500-2020."
+      ],
+      [
+        "What is the residential capacity in FEMA guidance?",
+        "FEMA describes residential safe rooms as having a design occupant capacity of 16 or fewer."
+      ],
+      [
+        "Does a door need a label?",
+        "FEMA says impact-protective systems, including door assemblies, must be listed and labeled to show ICC 500 compliance."
+      ]
+    ],
+    "sources": [
+      {
+        "label": "FEMA, Taking Shelter from the Storm (P-320)",
+        "url": "https://www.fema.gov/sites/default/files/documents/fema_taking-shelter-from-the-storm_p-320.pdf"
+      },
+      {
+        "label": "FEMA, Residential Safe Room Flood Siting Fact Sheet",
+        "url": "https://www.fema.gov/sites/default/files/documents/fema_residential-safe-room-flood_fact-sheet_2025.pdf"
+      },
+      {
+        "label": "FEMA, Safe Room Resources",
+        "url": "https://www.fema.gov/emergency-managers/risk-management/safe-rooms/resources"
+      },
+      {
+        "label": "Alabama Emergency Management Agency, Storm Shelter Tax Credit",
+        "url": "https://ema.alabama.gov/resources/alabama-storm-shelter-tax-credit/"
+      }
+    ],
+    "related": [
+      "installer-questions",
+      "shelter-types"
+    ],
+    "table": {
+      "caption": "Glossary",
+      "headers": [
+        "Term",
+        "Plain meaning"
+      ],
+      "rows": [
+        [
+          "FEMA P-320",
+          "Residential safe room guidance and prescriptive plans"
+        ],
+        [
+          "FEMA P-361",
+          "Residential and community safe room guidance and FEMA funding criteria"
+        ],
+        [
+          "ICC 500",
+          "Minimum storm shelter design and construction standard"
+        ],
+        [
+          "Listed and labeled",
+          "A unit or protective system bears a label showing applicable compliance"
+        ],
+        [
+          "Signed and sealed",
+          "Construction documents bear a design professional’s seal"
+        ]
+      ]
+    },
+    "links": [
+      [
+        "Alabama tax credit",
+        "/tax-credit/"
+      ]
+    ]
+  },
+  {
+    "slug": "installer-questions",
+    "title": "Questions to ask a storm shelter installer",
+    "summary": "Use a practical checklist to ask about shelter standards, flood risk, permits, access, tax credit paperwork and a written contract.",
+    "intro": "Take a written list to each conversation and keep the answers with the proposal. FEMA recommends checking claims and involving a licensed design professional.",
+    "sections": [
+      {
+        "h": "Key takeaways",
+        "paragraphs": [],
+        "bullets": [
+          "Ask which standards and editions apply and request supporting documents.",
+          "Discuss flood risk, foundations and the route to the shelter.",
+          "Contact the local building official about permits and code requirements.",
+          "Verify license, insurance, contract terms and tax credit documentation yourself."
+        ]
+      },
+      {
+        "h": "Standards and documents",
+        "paragraphs": [
+          "FEMA says claims that a shelter meets FEMA and ICC criteria should be verified by independent testing or engineering analysis. Ask about the exact product and installation in the proposal, not only a general description of the company.",
+          "FEMA does not approve, certify, endorse or recommend contractors, firms or products. FEMA says contractors may not claim FEMA approval or FEMA certification. Request evidence and read it before making a decision."
+        ],
+        "bullets": [
+          "Which FEMA and ICC editions does the proposed shelter meet?",
+          "Is the unit listed and labeled to show ICC 500 compliance, or will signed and sealed construction documents be supplied?",
+          "Where is the door assembly label, and what edition does it identify?",
+          "What independent testing or engineering analysis supports the stated claims?",
+          "Will a licensed design professional review the design and foundation?"
+        ]
+      },
+      {
+        "h": "Site, water and foundation",
+        "paragraphs": [
+          "FEMA does not support safe rooms where floodwater could endanger occupants. Its guidance suggests asking local emergency management, floodplain management or a building official whether the site floods. An in-ground design also needs a plan for water and buoyancy.",
+          "For an existing slab supporting a prefabricated room, FEMA says a registered design professional should evaluate it first. A slab that fails the manufacturer’s specifications may need to be cut out and replaced. Ask for the basis of the proposed approach."
+        ],
+        "bullets": [
+          "Has the flood risk been checked with the appropriate local office?",
+          "For an in-ground room, how will the ground slope away from the entrance?",
+          "How will a sump pump remove groundwater or stormwater, and how will anchoring resist buoyancy?",
+          "For an above-ground room, how will anchors resist sliding and overturning?",
+          "Who evaluates the existing slab and what happens if it is unsuitable?"
+        ]
+      },
+      {
+        "h": "Permits and access",
+        "paragraphs": [
+          "FEMA says anyone considering a safe room should contact the local building official about building code requirements. Ask the official directly which documents, permits and inspections apply to your project.",
+          "FEMA says an exterior room requires leaving the house, so occupants must reach it before dangerous weather arrives. ICC 500 requires a residential access opening within 150 feet of travel from the nearest residence entrance."
+        ],
+        "bullets": [
+          "Who will contact the building official and submit the permit application?",
+          "What documents and inspections does that official require?",
+          "How will each person reach and enter the room, including anyone with limited mobility?",
+          "For an exterior room, how was travel distance from the nearest entrance measured?"
+        ]
+      },
+      {
+        "h": "Alabama tax credit paperwork",
+        "paragraphs": [
+          "AEMA lists standards and engineered design drawings for the state credit. Its page says to apply in the same calendar year as installation and says you can send your complete set of engineered drawings to sheltertaxcredit@ema.alabama.gov to check that the shelter meets the standards before you buy. Confirm the current requirements directly with AEMA.",
+          "The listed documents include a specification sheet with an engineer seal dated 2021 or later, proof of primary residence and a zero-balance invoice. Ask how and when the installer will provide the documents; keep your own copies."
+        ],
+        "bullets": [
+          "Can you provide the sealed specification sheet and engineered drawings AEMA requires?",
+          "Will the final invoice show a zero balance when paid?",
+          "Which standards and editions are identified in the paperwork?",
+          "Can I send the complete set of engineered drawings to AEMA to check the standards before I buy?"
+        ]
+      },
+      {
+        "h": "License, insurance and contract",
+        "paragraphs": [
+          "Use the Alabama Home Builders Licensure Board licensee search linked below to check the information the installer gives you. Ask for insurance information and verify it independently. Confirm the work and responsibilities in a written contract before agreeing.",
+          "Compare itemized written estimates from more than one installer. Ask what is included and excluded, and how any change to the scope would be documented. Keep the written proposal alongside the documents supporting the shelter."
+        ],
+        "bullets": [
+          "What name and license information should I use for the board’s search?",
+          "How can I independently verify the insurance information?",
+          "What work, materials, permits and inspections are included in the written proposal?",
+          "What is excluded, and how are changes documented?"
+        ]
+      },
+      {
+        "h": "How our referral service fits in",
+        "paragraphs": [
+          "We are a referral service, and installers pay us referral fees. We do not endorse or guarantee any installer; you decide whom to hire and should verify everything yourself.",
+          "Use the questions here whether you contact an installer through this site or independently. The proposal, documents and answers belong to the installer and the relevant public offices, so ask those sources to clarify anything you do not understand."
+        ],
+        "bullets": []
+      }
+    ],
+    "faq": [
+      [
+        "Does FEMA approve installers?",
+        "FEMA does not approve or certify contractors, firms or products. Verify claims through independent testing or engineering analysis."
+      ],
+      [
+        "Who should I ask about permits?",
+        "FEMA says to contact your local building official about building code requirements."
+      ],
+      [
+        "Can I send drawings to AEMA before I buy?",
+        "You can send your complete set of engineered drawings to sheltertaxcredit@ema.alabama.gov to check that the shelter meets the standards before you buy."
+      ],
+      [
+        "What should I check about a slab?",
+        "FEMA says a registered design professional should evaluate an existing slab before it supports a prefabricated safe room."
+      ]
+    ],
+    "sources": [
+      {
+        "label": "FEMA, Taking Shelter from the Storm (P-320)",
+        "url": "https://www.fema.gov/sites/default/files/documents/fema_taking-shelter-from-the-storm_p-320.pdf"
+      },
+      {
+        "label": "FEMA, Residential Safe Room Flood Siting Fact Sheet",
+        "url": "https://www.fema.gov/sites/default/files/documents/fema_residential-safe-room-flood_fact-sheet_2025.pdf"
+      },
+      {
+        "label": "Alabama Emergency Management Agency, Storm Shelter Tax Credit",
+        "url": "https://ema.alabama.gov/resources/alabama-storm-shelter-tax-credit/"
+      },
+      {
+        "label": "Alabama Home Builders Licensure Board, Licensee Search",
+        "url": "https://hblb.alabama.gov/https-alhobv7prod-glsuite-us-glsuiteweb-clients-alhob-public-licenseesearch-aspx/"
+      }
+    ],
+    "related": [
+      "fema-p-320-icc-500",
+      "shelter-types"
+    ],
+    "links": [
+      [
+        "Licensee search",
+        "https://hblb.alabama.gov/https-alhobv7prod-glsuite-us-glsuiteweb-clients-alhob-public-licenseesearch-aspx/"
+      ],
+      [
+        "Cost guide",
+        "/cost-guide/"
+      ],
+      [
+        "Alabama tax credit",
+        "/tax-credit/"
+      ]
+    ]
+  },
+  {
+    "slug": "register-and-alerts",
+    "title": "Local tornado alerts and shelter registration in the Birmingham area",
+    "summary": "Find county tornado alert signups and shelter registration information for Jefferson, Shelby and St. Clair County households.",
+    "intro": "County alert and shelter information differs by address. This guide reflects the sources available as of December 8, 2026; confirm current procedures with your county.",
+    "sections": [
+      {
+        "h": "Key takeaways",
+        "paragraphs": [],
+        "bullets": [
+          "Check the county for your street address before choosing an alert system.",
+          "Jefferson County offers JeffCoALert and a community shelter locator; ask the EMA about private shelter information.",
+          "ShelbyALerts asks about a personal shelter during signup.",
+          "St. Clair County announced a private shelter registry in September 2025; call to confirm how to register today."
+        ]
+      },
+      {
+        "h": "Find your county",
+        "paragraphs": [
+          "Several cities in the Birmingham area cross county lines. Hoover, Vestavia Hills and Helena are in Jefferson and Shelby counties; Trussville is in Jefferson and St. Clair. Leeds spans Jefferson, Shelby and St. Clair. Check the county for your actual address before using an alert system or registry.",
+          "Mountain Brook, Homewood, Bessemer, Gardendale, Irondale, Center Point and Pinson are in Jefferson County. Pelham and Alabaster are in Shelby County, while Moody is in St. Clair County. A city name alone may not settle the question for a city that spans counties.",
+          "Keep your address and contact information handy when asking the county about its services. The table below summarizes the resources identified in this research; the county is the right place to confirm current details.",
+          "AEMA’s county contacts page lists county EMA phone numbers."
+        ],
+        "bullets": []
+      },
+      {
+        "h": "Jefferson County",
+        "paragraphs": [
+          "Jefferson County 911 describes JeffCoALert as a free emergency notification signup. Jefferson County EMA’s storm shelter page provides a locator and information about community shelter open or closed status. Local jurisdictions manage community shelters, rather than JCEMA.",
+          "JCEMA says community shelters have limited capacity, are not designed for prolonged comfort and are useful for people who can get there before a storm arrives. Check the current local information and plan your route before severe weather threatens.",
+          "We did not find a Jefferson County private-shelter registry. Ask Jefferson County EMA at 205-254-2039 whether it has a current way to share your shelter location. Do not assume an alert signup also registers a private shelter."
+        ],
+        "bullets": [],
+        "links": [
+          [
+            "Sign up for JeffCoALert",
+            "https://public.alertsense.com/SignUp/?RegionId=2273"
+          ]
+        ]
+      },
+      {
+        "h": "Shelby County",
+        "paragraphs": [
+          "Shelby County says ShelbyALerts signup asks whether you have a personal storm shelter at home, and that this tells the county about your shelter. Review the question during signup and ask the county if you need help with your information. Shelby County also lists community shelters.",
+          "Shelby County says emergency notifications such as tornado warnings cannot reach a phone on Do Not Disturb. It suggests considering the repeated-calls setting so emergency voice calls can ring. Check your phone settings as part of your alert plan.",
+          "For Nixle notices, Shelby County says to text SHELBYALERTS to 888777. Different services serve different purposes, so read the signup information and select the notices relevant to your household."
+        ],
+        "bullets": []
+      },
+      {
+        "h": "St. Clair County",
+        "paragraphs": [
+          "St. Clair News-Aegis reported in September 2025 that residents could voluntarily register a private storm shelter with the county EMA. The report says the information is confidential and goes on file with Central Dispatch so first responders know where to look if someone is trapped.",
+          "As announced, residents could message the St. Clair County EMA Facebook page with their name, address, phone number and shelter location, call 205-884-6800 or email ema@stclairco.com. Call to confirm how to register today before sending details.",
+          "For Alert St Clair, the reported text signup is STCEMA to 38276. Confirm the current service with the EMA and keep a separate plan for where to shelter when an alert arrives."
+        ],
+        "bullets": [],
+        "links": [
+          [
+            "Sign up for Alert St Clair",
+            "https://public.alertsense.com/SignUp?RegionId=2275"
+          ]
+        ]
+      },
+      {
+        "h": "Use more than one information source",
+        "paragraphs": [
+          "The National Weather Service recommends listening to local news or NOAA Weather Radio during a tornado. County alerts can be part of a broader plan that includes knowing where to go and how to get there.",
+          "Talk through the plan with everyone in your household. Review the county’s current instructions when you sign up, and revisit your contact details and shelter plan when they change."
+        ],
+        "bullets": []
+      }
+    ],
+    "faq": [
+      [
+        "Does Jefferson County have a private shelter registry?",
+        "We did not find one. Ask Jefferson County EMA at 205-254-2039 about current options."
+      ],
+      [
+        "How does Shelby County learn about a personal shelter?",
+        "Shelby County says its ShelbyALerts signup asks whether you have a personal shelter at home."
+      ],
+      [
+        "How do I register in St. Clair County?",
+        "A registry was announced in September 2025. Call 205-884-6800 to confirm how to register today."
+      ],
+      [
+        "What if my city crosses county lines?",
+        "Check the county for your street address before selecting county alerts or asking about registration."
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Jefferson County EMA, Storm Shelters",
+        "url": "https://www.jeffcoema.org/storm-shelters"
+      },
+      {
+        "label": "Jefferson County 911, Everbridge Emergency Notifications",
+        "url": "https://www.jeffco911.org/resources/everbridge-emergency-notifications/"
+      },
+      {
+        "label": "Shelby County, ShelbyALerts",
+        "url": "https://www.shelbyal.com/994"
+      },
+      {
+        "label": "Shelby County Sheriff, ShelbyALerts",
+        "url": "https://www.shelbyso.com/230/ShelbyALerts"
+      },
+      {
+        "label": "St. Clair News-Aegis, Private Storm Shelter Registration",
+        "url": "https://newsaegis.com/2025/09/22/residents-can-register-private-storm-shelters-with-st-clair-county-ema/"
+      },
+      {
+        "label": "The Trussville Tribune, St. Clair Shelter Registration",
+        "url": "https://www.trussvilletribune.com/2025/09/19/st-clair-county-ema-asks-for-people-to-register-storm-shelters/"
+      },
+      {
+        "label": "National Weather Service, What to Do During a Tornado",
+        "url": "https://www.weather.gov/safety/tornado-during"
+      },
+      {
+        "label": "AEMA, County Contacts",
+        "url": "https://ema.alabama.gov/contact/county-contacts/"
+      }
+    ],
+    "related": [
+      "tornado-checklist",
+      "shelter-types"
+    ],
+    "table": {
+      "caption": "County resources as of December 8, 2026",
+      "headers": [
+        "County",
+        "Alerts",
+        "Shelter registration",
+        "Where to ask"
+      ],
+      "rows": [
+        [
+          "Jefferson",
+          "JeffCoALert",
+          "No private registry found; ask EMA",
+          "JCEMA: 205-254-2039"
+        ],
+        [
+          "Shelby",
+          "ShelbyALerts; text SHELBYALERTS to 888777",
+          "Personal shelter question during signup",
+          "Shelby County EMA: 205-669-3999"
+        ],
+        [
+          "St. Clair",
+          "Text STCEMA to 38276",
+          "Private registry announced September 2025; call to confirm",
+          "205-884-6800; ema@stclairco.com"
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "tornado-checklist",
+    "title": "Tornado preparedness checklist for Birmingham homes",
+    "summary": "Make a Birmingham-area tornado plan with NWS alert definitions, shelter choices, supplies, seasonal preparation and local alerts.",
+    "intro": "A household plan connects the warning you receive to a place you can reach. Use this checklist to prepare before severe weather and review it with everyone at home.",
+    "sections": [
+      {
+        "h": "Key takeaways",
+        "paragraphs": [],
+        "bullets": [
+          "A watch means tornadoes are possible; a warning means one has been sighted or indicated by radar.",
+          "Choose a basement, safe room or interior room on the lowest floor away from windows.",
+          "Keep supplies, a route and a way to receive alerts ready.",
+          "Mobile homes and vehicles are not safe places during a tornado, according to NWS."
+        ]
+      },
+      {
+        "h": "Know the alerts",
+        "paragraphs": [
+          "The National Weather Service says a tornado watch means tornadoes are possible in and near the watch area. Review your plans, take inventory of supplies, check your safe room and be ready to act quickly.",
+          "A tornado warning means a tornado has been sighted or indicated by radar and danger is imminent. Move to an interior room on the lowest floor of a sturdy building, away from windows. If you are in a mobile home, vehicle or outdoors, move to the closest substantial shelter.",
+          "NWS describes a tornado emergency as its highest alert level: a violent tornado has touched down in the watch area and catastrophic damage is confirmed. Seek refuge immediately; do not try to outrun a tornado in a vehicle."
+        ],
+        "bullets": [
+          "Review the meaning of watch, warning and emergency with your household.",
+          "Choose a way to receive local warnings and listen to local news or NOAA Weather Radio.",
+          "Check your county alert signup and keep contact information current."
+        ]
+      },
+      {
+        "h": "Pick your safest spot",
+        "paragraphs": [
+          "NWS advises going to a basement, safe room or interior room away from windows at home. Choose the spot in advance, and make sure everyone knows the route. If time allows, bring pets.",
+          "If you do not have a private shelter, consider the interior room guidance and check local community shelter information. Jefferson County EMA says its community shelters have limited capacity and are for people who can reach them before a storm arrives."
+        ],
+        "bullets": [
+          "Identify your basement, safe room or lowest-floor interior room away from windows.",
+          "Talk through the route and include pets in the plan.",
+          "Check local community shelter information before severe weather approaches."
+        ]
+      },
+      {
+        "h": "Gather supplies",
+        "paragraphs": [
+          "A Red Cross spokesperson quoted by CBS 42 recommends water, identification, a phone and charger, batteries, medication and something to protect your head, such as a bike helmet. Keep these items together where they can support your plan.",
+          "Shelby County warns that Do Not Disturb can prevent emergency notifications from reaching a phone. It suggests considering repeated calls so emergency voice calls can ring."
+        ],
+        "bullets": [
+          "Pack water, identification and needed medication.",
+          "Have a phone, charger and batteries available.",
+          "Include a helmet or other head protection and plan for pets.",
+          "Review the phone settings that could silence emergency calls."
+        ]
+      },
+      {
+        "h": "Before the season",
+        "paragraphs": [
+          "NWS Birmingham says Alabama has a secondary severe weather season beginning in November. It also says November is the state’s third-most active month for tornadoes. Prepare for both the spring and fall seasons.",
+          "Tornadoes can occur at any time of day or night and at any time of year, according to NWS. Use seasonal preparation as a reminder to revisit the plan, rather than as a reason to ignore warnings at other times."
+        ],
+        "bullets": [
+          "Review your alert methods, shelter location and supplies before the season.",
+          "Discuss the plan with everyone at home and check any local shelter information.",
+          "Keep a NOAA Weather Radio or local news available for weather information."
+        ]
+      },
+      {
+        "h": "During a warning",
+        "paragraphs": [
+          "NWS says to move promptly to a basement, safe room or interior room on the lowest floor of a sturdy building and avoid windows. A warning signals imminent danger, so follow the plan you have already chosen.",
+          "If you have a shelter, NWS recommends checking it during a watch. Keep the route clear and supplies in the shelter so the household can use the plan when needed."
+        ],
+        "bullets": [
+          "Move to the chosen safe place immediately and stay away from windows.",
+          "Bring pets if time allows and use head protection.",
+          "Check the shelter during a watch; keep its route clear and supplies ready."
+        ]
+      },
+      {
+        "h": "Mobile homes, vehicles and outdoors",
+        "paragraphs": [
+          "NWS says a mobile home, tent, shed or storage facility is not safe during a tornado. If outdoors, seek a sturdy building. Jefferson County EMA encourages people in manufactured homes to decide early, during the watch phase, to go to a shelter.",
+          "NWS says a vehicle is not safe: drive to the closest shelter. If you cannot reach one, get down in the car and cover your head, or leave the car for a low-lying area such as a ditch. Do not try to outrun a tornado in a vehicle."
+        ],
+        "bullets": [
+          "Plan an early move from a mobile home to substantial shelter.",
+          "Outside, seek a sturdy building rather than a shed or tent.",
+          "In a vehicle, seek the closest shelter and follow NWS guidance if none can be reached."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "What does a tornado watch mean?",
+        "NWS says tornadoes are possible in and near the watch area. Review plans and be ready to act quickly."
+      ],
+      [
+        "What does a warning mean?",
+        "NWS says a tornado has been sighted or indicated by radar and danger is imminent. Move to shelter immediately."
+      ],
+      [
+        "Is a mobile home safe in a tornado?",
+        "NWS says a mobile home is not safe during a tornado. Plan an early move to substantial shelter."
+      ],
+      [
+        "When is Alabama’s secondary severe weather season?",
+        "NWS Birmingham says it begins in November; November is the third-most active month for Alabama tornadoes."
+      ]
+    ],
+    "sources": [
+      {
+        "label": "National Weather Service, Tornado Safety",
+        "url": "https://www.weather.gov/safety/tornado"
+      },
+      {
+        "label": "National Weather Service, Understand Tornado Alerts",
+        "url": "https://www.weather.gov/safety/tornado-ww"
+      },
+      {
+        "label": "National Weather Service, What to Do During a Tornado",
+        "url": "https://www.weather.gov/safety/tornado-during"
+      },
+      {
+        "label": "AL.com, Alabama Secondary Severe Weather Season",
+        "url": "https://www.al.com/weather/2025/11/alabamas-severe-weather-threat-for-2025-is-not-over-what-to-know-about-secondary-storm-season.html"
+      },
+      {
+        "label": "CBS 42, Jefferson County EMA Storm Shelters",
+        "url": "https://www.cbs42.com/news/local/jefferson-county-ema-opening-storm-shelters-in-anticipation-of-severe-weather/"
+      },
+      {
+        "label": "Shelby County Sheriff, ShelbyALerts",
+        "url": "https://www.shelbyso.com/230/ShelbyALerts"
+      },
+      {
+        "label": "Jefferson County EMA, Storm Shelters",
+        "url": "https://www.jeffcoema.org/storm-shelters"
+      }
+    ],
+    "related": [
+      "shelter-types",
+      "register-and-alerts"
+    ]
+  }
+]
