@@ -455,9 +455,10 @@ footer .fine { font-size: 14px; color: var(--footer-fine); }
   .menu nav a { display: flex; align-items: center; min-height: 48px; font-size: 17px; color: var(--white); }
   .menu nav .header-action { justify-content: center; margin-top: 10px; color: var(--ink); }
   .hero-grid { grid-template-columns: 1fr; gap: 28px; }
-  .hero.home-hero { padding-block: 36px 48px; }
+  .hero.home-hero { padding-block: 24px 36px; }
+  .home-hero .hero-photo img { object-position: 50% 20%; }
   .photo-hero::after {
-    background: linear-gradient(180deg, rgba(14, 26, 34, .76) 0%, rgba(14, 26, 34, .88) 100%);
+    background: linear-gradient(180deg, rgba(14, 26, 34, .52) 0%, rgba(14, 26, 34, .74) 48%, rgba(14, 26, 34, .88) 100%);
   }
   .proof .wrap { display: block; }
   .proof .wrap > * { display: block; padding: 10px 0; }
@@ -476,7 +477,11 @@ footer .fine { font-size: 14px; color: var(--footer-fine); }
   .content { padding-block: 48px; }
   .hero .actions { flex-direction: column; }
   .hero .actions .button { width: 100%; }
-  .home-hero h1 { font-size: clamp(32px, 8.8vw, 40px); }
+  .home-hero h1 { font-size: clamp(30px, 8.2vw, 38px); margin-bottom: 12px; }
+  .home-hero .lead { font-size: 17px; margin-bottom: 16px; }
+  .sign-plate { margin-top: 14px; padding: 12px 16px; }
+  .sign-plate svg { width: 26px; }
+  .sign-plate a { margin-left: 36px; }
   .garage-sign { grid-template-columns: 1fr; gap: 12px; padding: 24px; min-height: 0; }
   .garage-sign > svg:first-child { width: 72px; }
   .garage-sign > svg:last-child { width: 40px; justify-self: end; }
