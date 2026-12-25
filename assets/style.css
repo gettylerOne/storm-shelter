@@ -295,22 +295,15 @@ button[disabled] { opacity: .7; cursor: wait; }
 .checklist-actions { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; margin-top: 16px; }
 .print-list { background: transparent; border-color: var(--ink); color: var(--ink); }
 
-/* Proof & Partner Placeholders */
-.proof-placeholders { background: var(--white); border-top: 1px solid rgba(14, 26, 34, .12); }
-.placeholder-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; margin-top: 24px; }
-.placeholder-card {
+/* Local storm shelter information */
+.local-info { background: var(--white); border-top: 1px solid rgba(14, 26, 34, .12); }
+.info-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; margin-top: 24px; }
+.info-card {
   padding: 24px; border-radius: 6px;
-  border: 2px dashed var(--muted); background: var(--surface);
+  border: 2px solid var(--ink); background: var(--white);
 }
-.placeholder-card--verified { border-style: solid; border-color: var(--ink); background: var(--white); }
-.placeholder-badge {
-  display: inline-block; font: 700 13px/1.2 var(--font);
-  background: var(--ink); color: var(--accent);
-  padding: 4px 10px; border-radius: 4px; margin-bottom: 10px;
-}
-.placeholder-card h3 { margin: 0 0 8px; font-size: 21px; }
-.placeholder-card p { margin: 0; font-size: 15px; color: var(--muted); }
-.placeholder-card--verified p { color: var(--ink); }
+.info-card h3 { margin: 0 0 8px; font-size: 21px; }
+.info-card p { margin: 0; font-size: 15px; color: var(--ink); }
 
 /* Owner Note */
 .owner { background: var(--surface); }
@@ -463,7 +456,7 @@ footer .fine { font-size: 14px; color: var(--footer-fine); }
   .proof .wrap { display: block; }
   .proof .wrap > * { display: block; padding: 10px 0; }
   .proof .wrap > * + * { border-left: 0; border-top: 1px solid rgba(14, 26, 34, .25); }
-  .history-grid, .placeholder-grid, .key-points, .cards, .links { grid-template-columns: 1fr; gap: 20px; }
+  .history-grid, .info-grid, .key-points, .cards, .links { grid-template-columns: 1fr; gap: 20px; }
   .history-grid .track { top: 0; bottom: 0; left: 0; right: auto; width: 2px; height: auto; }
   .history-grid > div { padding: 0 0 18px 20px; }
 }
