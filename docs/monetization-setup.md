@@ -3,7 +3,7 @@
 Complete this checklist in order before starting your CallRail trial and flipping the site out of preview mode.
 
 ## 1. Set Up Your Lead Ledger (10 minutes)
-Every form submission automatically triggers `netlify/functions/submission-created.mjs` after Netlify's reCAPTCHA and honeypot checks pass.
+Every form submission automatically triggers `netlify/functions/submission-created.mjs` after Netlify's honeypot and Akismet spam checks pass.
 
 1. Create a Google Sheet with columns: `lead_id`, `submitted_at`, `routed_partner`, `name`, `phone`, `zip`, `service`, `timeline`, `consent_calls_texts`, `consent_text_version`, `source_url`.
 2. In **Extensions → Apps Script**, deploy a simple `doPost(e)` Web App (or use Make/Zapier) that appends `JSON.parse(e.postData.contents)` as a new row.

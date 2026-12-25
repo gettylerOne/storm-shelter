@@ -49,9 +49,7 @@ document.querySelectorAll('form[name=quote]').forEach(form => {
       firstInvalid.focus();
       return;
     }
-    sessionStorage.removeItem('lead_submitted');
-    const response = form.querySelector('[name="g-recaptcha-response"]');
-    if (response && response.value.trim()) sessionStorage.setItem('lead_submitted', '1');
+    sessionStorage.setItem('lead_submitted', '1');
     const submitBtn = form.querySelector('button[type="submit"]');
     if (submitBtn && !submitBtn.disabled) {
       submitBtn.dataset.origText = submitBtn.textContent;

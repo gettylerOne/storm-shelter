@@ -21,7 +21,7 @@
     "measurementId": "G-7MYSWLJVGJ"
   },
   "recaptcha": {
-    "enabled": true
+    "enabled": false
   },
   "partnerInstaller": {
     "name": "an independent local Alabama storm shelter installer",

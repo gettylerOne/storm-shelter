@@ -189,7 +189,19 @@ if (config.indexing === true && launchConfigIssues(config).length === 0) {
  if (!/^User-agent: \*\nAllow: \/\nSitemap: /m.test(robots)) fail(path.join(root,'robots.txt'), 'Indexing requires Allow: / and a sitemap');
  const headers = await readFile('netlify.toml','utf8');
  if (/X-Robots-Tag/i.test(headers)) fail(path.join(root,'robots.txt'), 'Indexing build still has X-Robots-Tag');
- if (!/name="quote"/.test(home) || !/data-netlify="true"/.test(home) || !/action="\/thank-you\/"/.test(home) || !/netlify-honeypot="bot-field"/.test(home) || !/data-netlify-recaptcha="true"/.test(home) || !/name="consent_calls_texts"/.test(home)) fail(path.join(root,'index.html'), 'Live quote form is missing required Netlify fields');
+ if (!/name="quote"/.test(home) || !/data-netlify="true"/.test(home) || !/action="\/thank-you\/"/.test(home) || !/netlify-honeypot="bot-field"/.test(home) || !/name="consent_calls_texts"/.test(home) || !/name="consent_text_version" value="2026-12-v2"/.test(home)) fail(path.join(root,'index.html'), 'Live quote form is missing required Netlify fields');
  if (/name="robots" content="noindex/.test(home)) fail(path.join(root,'index.html'), 'Home page is still noindex');
+ if (!home.includes('<meta name="google-site-verification" content="3tZvh2LcHbwEVmWvLJ9m_V0uILz9F_ATGpJJcG6J0Rk">')) fail(path.join(root,'index.html'), 'Home page is missing Google Search Console verification');
+ const quoteForms = [...home.matchAll(/<form\b[^>]*name="quote"[^>]*>[\s\S]*?<\/form>/g)].map(m => m[0]);
+ if (quoteForms.length !== 2 || !/id="hero-quote"/.test(home) || !/id="quote"/.test(home)) fail(path.join(root,'index.html'), 'Home page must include both #hero-quote and #quote forms');
+ const fieldNames = form => [...form.matchAll(/\bname="([^"]+)"/g)].map(m => m[1]).filter(name => name !== 'quote').sort().join(',');
+ if (quoteForms.length === 2 && fieldNames(quoteForms[0]) !== fieldNames(quoteForms[1])) fail(path.join(root,'index.html'), 'Hero and bottom quote forms must use matching field names');
+ for (const form of quoteForms) {
+  if (!/data-netlify="true"/.test(form) || !/action="\/thank-you\/"/.test(form) || !/netlify-honeypot="bot-field"/.test(form) || !/name="bot-field"/.test(form) || !/name="consent_calls_texts"/.test(form) || !/name="consent_text_version" value="2026-12-v2"/.test(form)) fail(path.join(root,'index.html'), 'Quote form is missing honeypot, consent, or thank-you fields');
+ }
+}
+for (const file of htmls) {
+ const html = await readFile(file, 'utf8');
+ if (/data-netlify-recaptcha/i.test(html)) fail(file, 'Netlify reCAPTCHA attribute remains');
 }
 if (failures) process.exitCode = 1;
