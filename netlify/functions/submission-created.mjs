@@ -1,5 +1,5 @@
 // Netlify event-triggered function: runs automatically on every verified
-// submission of the "quote" Netlify Form (after reCAPTCHA & honeypot checks).
+// submission of the "quote" Netlify Form (after honeypot & Akismet checks).
 // Zero external dependencies; uses Node 18+ built-in fetch.
 //
 // Configure in Netlify Dashboard -> Site configuration -> Environment variables:

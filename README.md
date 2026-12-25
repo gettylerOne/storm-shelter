@@ -8,10 +8,10 @@ Form-only launch is valid with `indexing: true` and `phone.confirmed: false`. In
 
 - Privacy, terms and consent are attorney-review drafts. Review consent, retention periods, applicable privacy laws, opt-out timing, limitation of liability and governing law before launch. Confirm the stated retention and response practices can be met.
 - Decide whether leads route through Netlify email notifications or a later function. Pass consent_calls_texts and consent_text_version with every lead; a missing or absent consent_calls_texts field means no consent. Retain the submission timestamp and page URL. The buyer agreement and any routing must treat a missing field as no consent for autodialed or texted contact.
-- Netlify provides reCAPTCHA v2; no siteKey is configured. Test rejection of submissions without the CAPTCHA on a deploy preview and confirm the CSP permits the widget. The generated CSP allows www.google.com and www.gstatic.com when reCAPTCHA is enabled. Review CSP when enabling integrations.
+- Quote forms use Netlify's honeypot (`netlify-honeypot="bot-field"`) and Netlify's automatic Akismet spam filtering. Do not add `data-netlify-recaptcha` while the home page has two `quote` forms; Netlify reCAPTCHA v2 allows only one widget per page.
 - Confirm partner coverage, tax-credit dates with AEMA, buyer agreement and all public claims before launch. The tax-credit page remains noindex and excluded from sitemap and llms.txt until `indexTaxCredit` is set to true after dates are verified. FAQ schema is retained without an expectation of rich results.
 
-When preview mode comes off, confirm Netlify re-detects the `quote` form with reCAPTCHA before sending traffic. Enable **Forms > Enable form detection** in the Netlify UI, then redeploy.
+When preview mode comes off, confirm Netlify re-detects the `quote` form before sending traffic. Enable **Forms > Enable form detection** in the Netlify UI, then redeploy. After deploy, submit both the hero form and the bottom form and confirm each reaches `/thank-you/` and appears in verified submissions.
 
 ## Adding a phone number later
 
