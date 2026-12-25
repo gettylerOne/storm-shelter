@@ -6,10 +6,10 @@ const config=JSON.parse(await readFile('site.config.json','utf8'));
 const credentialsComplete=['name','licenseNumber','licenseAuthority','verifiedOn'].every(k=>config.partnerInstaller[k]?.trim()) && !/\[[^\]]+\]/.test(config.partnerInstaller.name);
 async function walk(dir){return (await Promise.all((await readdir(dir,{withFileTypes:true})).map(d=>d.isDirectory()?walk(path.join(dir,d.name)):[path.join(dir,d.name)]))).flat()}
 const files=await walk(root); const htmls=files.filter(f=>f.endsWith('.html'));
-for (const file of files) { const data=await readFile(file); if (data.toString('utf8').toLowerCase().includes('havenhill')) { console.error(`${path.relative(root,file)}: Forbidden private location`); failures++; } }
+for (const file of files) { const data=await readFile(file); const text=data.toString('utf8'); if (text.toLowerCase().includes('havenhill')) { console.error(`${path.relative(root,file)}: Forbidden private location`); failures++; } if (/irondale/i.test(text)) { console.error(`${path.relative(root,file)}: Irondale appears in built output`); failures++; } }
 const home=await readFile(path.join(root,'index.html'),'utf8');
-if (/irondale/i.test(home)) { console.error('index.html: Irondale appears on home page'); failures++; }
-if (/irondale/i.test(JSON.stringify(config.ownerNote || {}))) { console.error('site.config.json: Irondale appears in owner note'); failures++; }
+if (/irondale/i.test(JSON.stringify(config))) { console.error('site.config.json: Irondale appears in site config'); failures++; }
+if (/irondale/i.test(await readFile('content/pages.json','utf8') + await readFile('content/guides.json','utf8'))) { console.error('content: Irondale appears in source content'); failures++; }
 function fail(file,msg){console.error(`${path.relative(root,file)}: ${msg}`);failures++}
 for(const file of htmls){const html=await readFile(file,'utf8');count++;
  for(const m of html.matchAll(/\b(?:href|src)\s*=\s*["']([^"']+)["']/gi)){let url=m[1].replaceAll('&amp;','&');if(/^(?:https?:|tel:|mailto:|data:|\/\/)/i.test(url))continue;const [pathname,fragment]=url.split('#');let target=pathname?path.resolve(pathname.startsWith('/')?root:path.dirname(file),pathname.replace(/^\//,'')):file;if(!target.startsWith(root+path.sep)&&target!==root){fail(file,`Link escapes public: ${url}`);continue}try{let info=await stat(target);if(info.isDirectory()){target=path.join(target,'index.html');await stat(target)}if(fragment&&target.endsWith('.html')){const dest=await readFile(target,'utf8');if(!new RegExp(`\\bid=["']${fragment.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')}["']`).test(dest))fail(file,`Missing fragment: ${url}`)}}catch{fail(file,`Broken link: ${url}`)}}
@@ -131,11 +131,11 @@ for (const file of htmls) {
 for (const url of sitemapUrls) if (!indexedUrls.includes(url)) fail(path.join(root,'sitemap.xml'), `Unexpected or missing page: ${url}`);
 for (const url of indexedUrls) if (!sitemapUrls.includes(url)) fail(path.join(root,'sitemap.xml'), `Page missing from sitemap: ${url}`);
 if (new Set(sitemapUrls).size !== sitemapUrls.length) fail(path.join(root,'sitemap.xml'), 'Duplicate sitemap URL');
-if (process.env.SITE_PREVIEW_BUILD==='1' || config.indexing !== true || launchConfigIssues(config).length) {
+if (process.env.SITE_PREVIEW_BUILD==='1' || config.indexing !== true || launchConfigIssues(config).length || config.phone?.confirmed !== true) {
  const digits = config.phone.display.replace(/\D/g, '');
  for (const file of files.filter(f=>!f.includes('/assets/img/'))) {
   const data = await readFile(file, 'utf8');
-  if (/tel:/i.test(data) || data.includes(config.phone.display) || data.includes(digits)) fail(file, 'Phone rendered in preview');
+  if (/tel:/i.test(data) || data.includes(config.phone.display) || data.includes(digits) || /Calls may be recorded/i.test(data) || /\[CALL-TRACKING PROVIDER\]/.test(data)) fail(file, 'Unconfirmed or preview phone rendered');
  }
 }
 if (failures) process.exitCode=1;
@@ -184,4 +184,12 @@ let fontBytes = 0;
 for (const file of files.filter(f => f.includes('/assets/fonts/') && f.endsWith('.woff2'))) fontBytes += (await stat(file)).size;
 if (fontBytes > 70 * 1024) fail(path.join(root,'assets/fonts'), 'Font files exceed 70 KB');
 for (const file of files.filter(f => /\.(?:html|css|js|txt)$/.test(f))) if (/barlow/i.test(await readFile(file,'utf8'))) fail(file, 'Barlow reference remains');
+if (config.indexing === true && launchConfigIssues(config).length === 0) {
+ const robots = await readFile(path.join(root,'robots.txt'),'utf8');
+ if (!/^User-agent: \*\nAllow: \/\nSitemap: /m.test(robots)) fail(path.join(root,'robots.txt'), 'Indexing requires Allow: / and a sitemap');
+ const headers = await readFile('netlify.toml','utf8');
+ if (/X-Robots-Tag/i.test(headers)) fail(path.join(root,'robots.txt'), 'Indexing build still has X-Robots-Tag');
+ if (!/name="quote"/.test(home) || !/data-netlify="true"/.test(home) || !/action="\/thank-you\/"/.test(home) || !/netlify-honeypot="bot-field"/.test(home) || !/data-netlify-recaptcha="true"/.test(home) || !/name="consent_calls_texts"/.test(home)) fail(path.join(root,'index.html'), 'Live quote form is missing required Netlify fields');
+ if (/name="robots" content="noindex/.test(home)) fail(path.join(root,'index.html'), 'Home page is still noindex');
+}
 if (failures) process.exitCode = 1;

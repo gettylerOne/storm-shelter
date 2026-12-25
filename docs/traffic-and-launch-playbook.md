@@ -6,12 +6,13 @@ This playbook covers the exact steps to take `birminghamstormshelters.com` from 
 
 ## 1. Go-Live & Launch Gate Checklist
 
-Running `node check.mjs --launch` currently flags **4 remaining blockers** in `site.config.json`:
+Form-only launch is the current path: `indexing` is `true`, the quote form is live, and `phone.confirmed` stays `false` until a CallRail number is ready.
 
-1. **`indexing` is `false`** → Change to `true` when ready for Google to crawl and index the site.
-2. **`partnerInstaller.name` is `[PARTNER LEGAL NAME]`** → Replace with your partner installer's real legal name (and fill `licenseNumber`, `licenseAuthority`, `verifiedOn`, and `insuranceVerifiedOn` to unlock the verified credentials card and auto-hide the pre-launch placeholders).
-3. **`legal.callTrackingProvider` is `[CALL-TRACKING PROVIDER]`** → Set to `"CallRail"` (or your chosen provider).
-4. **`phone.confirmed` is `false`** → Set `phone.display` to your live `(205)` CallRail tracking number and set `phone.confirmed` to `true`.
+When you add calling later:
+
+1. **`legal.callTrackingProvider`** → Set to `"CallRail"` (or your chosen provider).
+2. **`phone.confirmed`** → Set `phone.display` to your live `(205)` CallRail tracking number and set `phone.confirmed` to `true`.
+3. Fill `partnerInstaller` license fields only after those credentials are verified.
 
 ### Recommended Additional Launch Toggles in `site.config.json`
 - **`indexTaxCredit`: `true`** — Verify current AEMA tax-credit dates, then flip to `true` so `/tax-credit/` is included in `sitemap.xml` and eligible to rank for *"Alabama storm shelter tax credit"*.
@@ -134,13 +135,13 @@ Keep ad copy accurate to your referral model (no fabricated ratings, no "FEMA-ap
 ## 4. 30-60-90 Day Organic SEO & Authority Plan
 
 1. **Days 1–30 (Index + Entity Setup):**
-   - Submit sitemap in Google Search Console & Bing; verify all 34 indexable pages are crawled (excluding `/404.html` and `/thank-you/`).
+   - Submit sitemap in Google Search Console & Bing; verify the indexable pages are crawled (excluding `/404.html`, `/thank-you/`, and `/tax-credit/` while that page stays noindex).
    - Create branded social/entity profiles (Facebook Page, YouTube channel, LinkedIn Company Page) pointing to `https://birminghamstormshelters.com/`.
    - **Do not** create a fake Google Business Profile at a home/virtual address.
 2. **Days 31–60 (Backlinks + Real Proof):**
    - Publish 2–3 short YouTube videos (screen-recorded slides + voiceover) on *"Alabama Storm Shelter Tax Credit ($3,000)"*, *"Garage-Floor vs. Above-Ground Safe Rooms in Birmingham"*, and *"6 Questions to Ask Any Storm Shelter Installer"*, linking to the matching pages.
    - Pitch your `/tax-credit/` and `/guides/register-and-alerts/` pages as free homeowner resources to Birmingham real estate agents, HOA newsletters, and local weather/preparedness blogs.
-   - Replace the 4 `#local-proof` placeholder cards with real partner credentials, 3–4 authentic Birmingham install photos, and realistic starting price ranges once your partner is signed.
+   - Add verified partner credentials, authentic Birmingham install photos, and homeowner feedback only after those details are checked. Do not invent reviews or install counts.
 3. **Days 61–90 (Search Console Optimization):**
    - Open Google Search Console → **Performance** and find queries where you rank **positions 6–20** with impressions.
    - Expand those specific pages (especially `/tax-credit/`, `/cost-guide/`, and top-performing `/areas/*-al/` pages) with additional FAQs answering the exact questions searchers are typing.

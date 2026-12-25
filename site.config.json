@@ -1,6 +1,6 @@
 {
-  "_TODO": "Replace tracking phone placeholders, confirm domain, and fill verified partner credentials before launch.",
-  "indexing": false,
+  "_TODO": "Form-only launch: add a confirmed CallRail number later if phone leads are needed. Fill verified partner credentials only after they are checked.",
+  "indexing": true,
   "brand": "Birmingham Storm Shelters",
   "niche": "storm shelters and safe rooms",
   "domain": "birminghamstormshelters.com",
@@ -24,7 +24,7 @@
     "enabled": true
   },
   "partnerInstaller": {
-    "name": "[PARTNER LEGAL NAME]",
+    "name": "an independent local Alabama storm shelter installer",
     "licenseNumber": "",
     "licenseAuthority": "",
     "verifiedOn": "",
@@ -71,7 +71,6 @@
     "Helena",
     "Gardendale",
     "Bessemer",
-    "Irondale",
     "Leeds",
     "Center Point",
     "Pinson",
@@ -138,7 +137,7 @@
       ]
     ],
     "costCta": "Request a quote",
-    "thankTitle": "Thanks, we've received your request. {partner}, an independent local installer, may call or text you about it.",
+    "thankTitle": "Thanks, we've received your request. An independent local installer may call or text you about it.",
     "thankSteps": [
       "Your request is shared with a partner installer.",
       "The installer can contact you to discuss your property and needs.",
@@ -146,8 +145,8 @@
     ],
     "thankCall": "Prefer to talk now? Call",
     "checklistIntro": "We don't test, approve or certify shelters. Use these questions with any installer, including the one we connect you with.",
-    "consent": "I agree that Birmingham Storm Shelters and {partner} may call and text me at the phone number I entered about my storm shelter request, including with automated technology and prerecorded or artificial voice messages. Consent isn't required to request a quote or buy anything. Message frequency varies. Message and data rates may apply. Reply STOP to opt out or HELP for help.",
-    "sharing": "When you submit, we share your name, phone number, ZIP code and service choice with {partner}, an independent installer that pays us for referrals, so they can respond to your request. See our",
+    "consent": "I agree that Birmingham Storm Shelters and the independent local Alabama storm shelter installer we connect you with may call and text me at the phone number I entered about my storm shelter request, including with automated technology and prerecorded or artificial voice messages. Consent isn't required to request a quote or buy anything. Message frequency varies. Message and data rates may apply. Reply STOP to opt out or HELP for help.",
+    "sharing": "When you submit, we share your name, phone number, ZIP code and service choice with an independent local Alabama storm shelter installer that pays us for referrals, so they can respond to your request. See our",
     "recording": "Calls may be recorded and shared with the installer for quality and to follow up on your request.",
     "ctaDisclosure": "We're a referral service. We connect you with independent local storm shelter installers and don't install shelters ourselves."
   },
@@ -155,7 +154,7 @@
     "operator": "Tyler Bishop d/b/a Birmingham Storm Shelters",
     "privacyEmail": "privacy@birminghamstormshelters.com",
     "effectiveDate": "December 6, 2026",
-    "callTrackingProvider": "[CALL-TRACKING PROVIDER]"
+    "callTrackingProvider": ""
   },
   "redirectDomains": [
     "stormsheltersbirmingham.com",
@@ -165,7 +164,7 @@
     "display": "(205) 538-2495",
     "confirmed": false
   },
-  "contentUpdated": "2026-12-08",
+  "contentUpdated": "2026-12-25",
   "cityCounties": {
     "Hoover": [
       "Jefferson",
@@ -199,9 +198,6 @@
       "Shelby"
     ],
     "Gardendale": [
-      "Jefferson"
-    ],
-    "Irondale": [
       "Jefferson"
     ],
     "Leeds": [
@@ -298,12 +294,6 @@
       "phone": "(205) 631-1708",
       "address": "925 Main Street"
     },
-    "Irondale": {
-      "office": "Inspections",
-      "officeUrl": "https://cityofirondaleal.gov/departments/inspections/",
-      "phone": "(205) 769-0692",
-      "address": "1801 Crestwood Boulevard"
-    },
     "Leeds": {
       "office": "Building Safety",
       "officeUrl": "https://leedsalabama.gov/487/Building-Safety"
@@ -327,7 +317,7 @@
     }
   },
   "ownerNote": {
-    "approved": false,
+    "approved": true,
     "signature": "Tyler",
     "text": [
       "Like everybody around here, we know the feeling when the sirens start.",
